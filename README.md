@@ -1,0 +1,68 @@
+# Arithmetic Reasoning with LoRA + GRPO (Qwen2.5-0.5B-Instruct)
+
+NYU CS-GY 6953 Deep Learning, Fall 2026, Project 2.
+
+We adapt **Qwen2.5-0.5B-Instruct** (weights frozen) to integer arithmetic with
+**LoRA (955,392 trainable parameters, < 1M)**, a short **SFT warm start** on the
+provided training questions, and **GRPO** with verifiable rewards.
+
+## Results (validation, 300 questions)
+
+| Model | Greedy acc. | Easy | Medium | Hard | Sampled pass rate (T=1, k=16) | `a*b-c` sampled |
+|---|---|---|---|---|---|---|
+| Frozen base, starter prompt, 64 tok | 46.7% | 95% | 42% | 3% | – | – |
+| Supplied GRPO baseline (starter) | 46.7% | 96% | 42% | 2% | – | – |
+| Frozen base, `steps` prompt, 128 tok | 36.3% | 0% | 43% | 66% | 0.089 | 0.043 |
+| GRPO only (no SFT) | 94.7% | – | – | – | 0.928 | 0.624 |
+| SFT only | 99.3% | 100% | 100% | 98% | 0.979 | 0.909 |
+| **SFT + GRPO (final, `adapters/main`)** | **99.0%** | 100% | 100% | 97% | **0.985** | **0.936** |
+| SFT + GRPO, lr 5e-5, 8 epochs (`adapters/main2`) | 99.0% | 100% | 100% | 97% | 0.982 | 0.936 |
+
+Kaggle public leaderboard: 0.98333 (both `main` and `main2`).
+Full per-difficulty / per-shape tables: `results/summary.json`; figures: `results/figs/`.
+
+## Method summary
+
+1. **Prompt** (`common.py`, `steps`): a fixed template with one worked example; it depends
+   only on the expression (never on id or difficulty). Max 128 new tokens.
+2. **SFT warm start** (`sft.py`, `traces.py`): LoRA on all attention projections (r=4) and
+   MLP projections (r=1). Short step-by-step traces are built from `train.csv` only, and each
+   is checked against the provided label with the official parser. Completion-only loss,
+   2 epochs, lr 2e-4.
+3. **Probe** (`probe.py`): 8 samples per training question; questions solved 8/8 give zero
+   GRPO advantage and are dropped (~150 of 1,800 kept).
+4. **GRPO** (`train.py`, TRL 0.18.1): continue the SFT adapter; group size 8, 4 prompts/step,
+   beta=0, lr 2e-5, 4 epochs over the kept questions, starter reward (1 / 0.1 / 0).
+5. **Inference** (`predict.py`): one greedy completion, ≤128 new tokens, starter parser
+   `reward.parse_answer`. No tools, sampling, reranking, or ensembling.
+
+## Reproduce
+
+```bash
+pip install -r requirements.txt
+# put train.csv, validation.csv, test.csv, sample_submission.csv from the course in data/
+
+# exact submission from the released adapter
+python predict.py --adapter adapters/main --prompt steps --max-new 128 \
+    --data data/test.csv --output submission.csv
+
+# full training pipeline
+bash scripts/reproduce_final.sh
+```
+
+`notebooks/run_t4.ipynb` runs everything on Colab (tested on NVIDIA L4; T4 works with FP16).
+
+## Repository layout
+
+| Path | Content |
+|---|---|
+| `reward.py`, `baseline.py` | Unmodified starter kit (parser, reward, supplied baseline) |
+| `common.py` | Prompts, model loading, LoRA config, 1M-parameter check |
+| `traces.py`, `sft.py` | SFT data (training set only) and SFT training |
+| `probe.py` | Per-question sampled pass rates |
+| `train.py` | Configurable LoRA + GRPO with checkpoint/resume |
+| `predict.py` | **Exact inference script** used for the submission |
+| `analyze.py`, `count_params.py` | Error analysis, reward curves, parameter counts |
+| `adapters/` | Final LoRA adapters (`main` = submitted, `main2`, `sft`) |
+| `submissions/` | Submitted CSV files |
+| `results/` | Run statistics (time, peak memory, GPU), training logs, predictions, figures |

@@ -1,0 +1,300 @@
+{"id": "validation_0000", "expression": "69 - 41", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 28", "prediction": 28, "gold": 28, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0001", "expression": "17 * 9", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 153", "prediction": 153, "gold": 153, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0002", "expression": "79 - 78", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 1", "prediction": 1, "gold": 1, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0003", "expression": "66 * 78 - 26", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 502", "prediction": 502, "gold": 5122, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0004", "expression": "50 + 8 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 63", "prediction": 63, "gold": 122, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0005", "expression": "31 + 89", "shape": "add", "difficulty": "easy", "completion": "FINAL: 120", "prediction": 120, "gold": 120, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0006", "expression": "(75 - 23) * 7", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 105", "prediction": 105, "gold": 364, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0007", "expression": "25 + 47", "shape": "add", "difficulty": "easy", "completion": "FINAL: 72", "prediction": 72, "gold": 72, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0008", "expression": "22 + 45", "shape": "add", "difficulty": "easy", "completion": "FINAL: 67", "prediction": 67, "gold": 67, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0009", "expression": "39 * 64 - 29", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 250", "prediction": 250, "gold": 2467, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0010", "expression": "42 * 7", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 304", "prediction": 304, "gold": 294, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0011", "expression": "86 + 5 * 7", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 91", "prediction": 91, "gold": 121, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0012", "expression": "24 * 3", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 72", "prediction": 72, "gold": 72, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0013", "expression": "49 + 2 * 4", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 51", "prediction": 51, "gold": 57, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0014", "expression": "(99 - 42) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 100", "prediction": 100, "gold": 456, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0015", "expression": "45 * 2", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 90", "prediction": 90, "gold": 90, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0016", "expression": "15 * 8", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 120", "prediction": 120, "gold": 120, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0017", "expression": "46 + 83", "shape": "add", "difficulty": "easy", "completion": "FINAL: 129", "prediction": 129, "gold": 129, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0018", "expression": "(75 - 57) * 5", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 100", "prediction": 100, "gold": 90, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0019", "expression": "73 + 3 * 6", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 81", "prediction": 81, "gold": 91, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0020", "expression": "72 * 85 - 44", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 6140", "prediction": 6140, "gold": 6076, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0021", "expression": "(89 - 18) * 6", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 304", "prediction": 304, "gold": 426, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0022", "expression": "85 + 94", "shape": "add", "difficulty": "easy", "completion": "FINAL: 179", "prediction": 179, "gold": 179, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0023", "expression": "84 - 13", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 67", "prediction": 67, "gold": 71, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0024", "expression": "(65 - 19) * 9", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 308", "prediction": 308, "gold": 414, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0025", "expression": "22 + 5 * 6", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 30", "prediction": 30, "gold": 52, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0026", "expression": "39 + 65", "shape": "add", "difficulty": "easy", "completion": "FINAL: 104", "prediction": 104, "gold": 104, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0027", "expression": "(65 - 33) * 5", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 100", "prediction": 100, "gold": 160, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0028", "expression": "92 * 3", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 276", "prediction": 276, "gold": 276, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0029", "expression": "75 + 3 * 5", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 80", "prediction": 80, "gold": 90, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0030", "expression": "44 + 76", "shape": "add", "difficulty": "easy", "completion": "FINAL: 120", "prediction": 120, "gold": 120, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0031", "expression": "(36 - 15) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 72", "prediction": 72, "gold": 168, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0032", "expression": "(99 - 52) * 7", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 130", "prediction": 130, "gold": 329, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0033", "expression": "(93 - 93) * 9", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 0", "prediction": 0, "gold": 0, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0034", "expression": "68 + 4 * 8", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 70", "prediction": 70, "gold": 100, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0035", "expression": "32 * 2", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 64", "prediction": 64, "gold": 64, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0036", "expression": "46 - 38", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 8", "prediction": 8, "gold": 8, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0037", "expression": "33 * 9", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 287", "prediction": 287, "gold": 297, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0038", "expression": "79 + 87", "shape": "add", "difficulty": "easy", "completion": "FINAL: 166", "prediction": 166, "gold": 166, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0039", "expression": "18 * 75 - 86", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 130", "prediction": 130, "gold": 1264, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0040", "expression": "13 * 67 - 84", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 905", "prediction": 905, "gold": 787, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0041", "expression": "96 + 3 * 3", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 108", "prediction": 108, "gold": 105, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0042", "expression": "16 * 61 - 38", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 970", "prediction": 970, "gold": 938, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0043", "expression": "65 + 97", "shape": "add", "difficulty": "easy", "completion": "FINAL: 162", "prediction": 162, "gold": 162, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0044", "expression": "88 * 2", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 176", "prediction": 176, "gold": 176, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0045", "expression": "11 * 49 - 65", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 307", "prediction": 307, "gold": 474, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0046", "expression": "40 * 95 - 50", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 3650", "prediction": 3650, "gold": 3750, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0047", "expression": "43 * 8", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 344", "prediction": 344, "gold": 344, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0048", "expression": "13 * 8", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 104", "prediction": 104, "gold": 104, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0049", "expression": "98 + 5 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 103", "prediction": 103, "gold": 143, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0050", "expression": "70 + 5 * 8", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 63", "prediction": 63, "gold": 110, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0051", "expression": "47 + 77", "shape": "add", "difficulty": "easy", "completion": "FINAL: 124", "prediction": 124, "gold": 124, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0052", "expression": "57 + 69", "shape": "add", "difficulty": "easy", "completion": "FINAL: 126", "prediction": 126, "gold": 126, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0053", "expression": "40 * 5", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 200", "prediction": 200, "gold": 200, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0054", "expression": "26 * 2", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 53", "prediction": 53, "gold": 52, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0055", "expression": "(82 - 62) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 190", "prediction": 190, "gold": 160, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0056", "expression": "59 - 15", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 44", "prediction": 44, "gold": 44, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0057", "expression": "28 * 7", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 196", "prediction": 196, "gold": 196, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0058", "expression": "39 * 6", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 234", "prediction": 234, "gold": 234, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0059", "expression": "40 + 3 * 6", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 58", "prediction": 58, "gold": 58, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0060", "expression": "44 * 8", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 352", "prediction": 352, "gold": 352, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0061", "expression": "(72 - 58) * 5", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 100", "prediction": 100, "gold": 70, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0062", "expression": "37 + 99", "shape": "add", "difficulty": "easy", "completion": "FINAL: 136", "prediction": 136, "gold": 136, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0063", "expression": "28 - 18", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 10", "prediction": 10, "gold": 10, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0064", "expression": "58 + 2 * 5", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 60", "prediction": 60, "gold": 68, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0065", "expression": "63 * 73 - 16", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 459", "prediction": 459, "gold": 4583, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0066", "expression": "56 * 78 - 25", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 4130", "prediction": 4130, "gold": 4343, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0067", "expression": "(84 - 11) * 4", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 304", "prediction": 304, "gold": 292, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0068", "expression": "27 * 56 - 19", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 138", "prediction": 138, "gold": 1493, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0069", "expression": "(66 - 41) * 5", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 70", "prediction": 70, "gold": 125, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0070", "expression": "84 - 57", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 27", "prediction": 27, "gold": 27, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0071", "expression": "11 * 46 - 93", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 507", "prediction": 507, "gold": 413, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0072", "expression": "31 * 9", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 281", "prediction": 281, "gold": 279, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0073", "expression": "(77 - 60) * 9", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 138", "prediction": 138, "gold": 153, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0074", "expression": "60 - 38", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 22", "prediction": 22, "gold": 22, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0075", "expression": "21 * 7", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 147", "prediction": 147, "gold": 147, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0076", "expression": "46 - 31", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 15", "prediction": 15, "gold": 15, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0077", "expression": "62 - 50", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 12", "prediction": 12, "gold": 12, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0078", "expression": "(75 - 54) * 2", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 108", "prediction": 108, "gold": 42, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0079", "expression": "12 + 74", "shape": "add", "difficulty": "easy", "completion": "FINAL: 86", "prediction": 86, "gold": 86, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0080", "expression": "16 + 4 * 5", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 30", "prediction": 30, "gold": 36, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0081", "expression": "70 - 68", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 2", "prediction": 2, "gold": 2, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0082", "expression": "45 - 30", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 15", "prediction": 15, "gold": 15, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0083", "expression": "36 * 81 - 62", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 257", "prediction": 257, "gold": 2854, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0084", "expression": "45 + 88", "shape": "add", "difficulty": "easy", "completion": "FINAL: 133", "prediction": 133, "gold": 133, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0085", "expression": "17 + 67", "shape": "add", "difficulty": "easy", "completion": "FINAL: 84", "prediction": 84, "gold": 84, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0086", "expression": "40 + 92", "shape": "add", "difficulty": "easy", "completion": "FINAL: 132", "prediction": 132, "gold": 132, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0087", "expression": "28 + 59", "shape": "add", "difficulty": "easy", "completion": "FINAL: 87", "prediction": 87, "gold": 87, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0088", "expression": "65 + 2 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 71", "prediction": 71, "gold": 83, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0089", "expression": "97 - 40", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 57", "prediction": 57, "gold": 57, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0090", "expression": "(90 - 36) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 150", "prediction": 150, "gold": 432, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0091", "expression": "43 - 39", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 4", "prediction": 4, "gold": 4, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0092", "expression": "90 + 3 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 57", "prediction": 57, "gold": 117, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0093", "expression": "15 + 37", "shape": "add", "difficulty": "easy", "completion": "FINAL: 52", "prediction": 52, "gold": 52, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0094", "expression": "31 + 54", "shape": "add", "difficulty": "easy", "completion": "FINAL: 85", "prediction": 85, "gold": 85, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0095", "expression": "57 * 79 - 22", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 380", "prediction": 380, "gold": 4481, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0096", "expression": "57 + 95", "shape": "add", "difficulty": "easy", "completion": "FINAL: 152", "prediction": 152, "gold": 152, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0097", "expression": "30 * 37 - 71", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 125", "prediction": 125, "gold": 1039, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0098", "expression": "31 + 48", "shape": "add", "difficulty": "easy", "completion": "FINAL: 79", "prediction": 79, "gold": 79, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0099", "expression": "87 + 94", "shape": "add", "difficulty": "easy", "completion": "FINAL: 181", "prediction": 181, "gold": 181, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0100", "expression": "45 * 4", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 180", "prediction": 180, "gold": 180, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0101", "expression": "39 + 80", "shape": "add", "difficulty": "easy", "completion": "FINAL: 119", "prediction": 119, "gold": 119, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0102", "expression": "52 + 6 * 8", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 70", "prediction": 70, "gold": 100, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0103", "expression": "72 + 3 * 7", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 80", "prediction": 80, "gold": 93, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0104", "expression": "(86 - 29) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 100", "prediction": 100, "gold": 456, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0105", "expression": "79 * 9", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 751", "prediction": 751, "gold": 711, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0106", "expression": "21 * 62 - 88", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 130", "prediction": 130, "gold": 1214, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0107", "expression": "(53 - 34) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 10", "prediction": 10, "gold": 152, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0108", "expression": "78 * 97 - 68", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 705", "prediction": 705, "gold": 7498, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0109", "expression": "(65 - 38) * 5", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 100", "prediction": 100, "gold": 135, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0110", "expression": "83 - 81", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 2", "prediction": 2, "gold": 2, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0111", "expression": "11 * 34 - 27", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 45", "prediction": 45, "gold": 347, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0112", "expression": "(65 - 20) * 2", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 70", "prediction": 70, "gold": 90, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0113", "expression": "(44 - 10) * 6", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 240", "prediction": 240, "gold": 204, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0114", "expression": "(65 - 45) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 100", "prediction": 100, "gold": 160, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0115", "expression": "49 + 75", "shape": "add", "difficulty": "easy", "completion": "FINAL: 124", "prediction": 124, "gold": 124, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0116", "expression": "68 + 2 * 5", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 70", "prediction": 70, "gold": 78, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0117", "expression": "94 + 3 * 7", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 105", "prediction": 105, "gold": 115, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0118", "expression": "51 + 5 * 8", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 63", "prediction": 63, "gold": 91, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0119", "expression": "(67 - 45) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 103", "prediction": 103, "gold": 176, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0120", "expression": "13 * 35 - 31", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 460", "prediction": 460, "gold": 424, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0121", "expression": "33 + 42", "shape": "add", "difficulty": "easy", "completion": "FINAL: 75", "prediction": 75, "gold": 75, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0122", "expression": "38 * 8", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 304", "prediction": 304, "gold": 304, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0123", "expression": "35 * 9", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 315", "prediction": 315, "gold": 315, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0124", "expression": "(48 - 14) * 7", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 304", "prediction": 304, "gold": 238, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0125", "expression": "71 - 47", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 24", "prediction": 24, "gold": 24, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0126", "expression": "35 * 92 - 56", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 310", "prediction": 310, "gold": 3164, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0127", "expression": "61 * 68 - 36", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 405", "prediction": 405, "gold": 4112, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0128", "expression": "11 - 11", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 0", "prediction": 0, "gold": 0, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0129", "expression": "34 + 86", "shape": "add", "difficulty": "easy", "completion": "FINAL: 110", "prediction": 110, "gold": 120, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0130", "expression": "83 * 98 - 18", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 750", "prediction": 750, "gold": 8116, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0131", "expression": "35 * 44 - 34", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 140", "prediction": 140, "gold": 1506, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0132", "expression": "85 + 86", "shape": "add", "difficulty": "easy", "completion": "FINAL: 171", "prediction": 171, "gold": 171, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0133", "expression": "66 * 3", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 198", "prediction": 198, "gold": 198, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0134", "expression": "69 + 74", "shape": "add", "difficulty": "easy", "completion": "FINAL: 143", "prediction": 143, "gold": 143, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0135", "expression": "73 * 9", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 687", "prediction": 687, "gold": 657, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0136", "expression": "38 * 7", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 266", "prediction": 266, "gold": 266, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0137", "expression": "36 * 82 - 50", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 2918", "prediction": 2918, "gold": 2902, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0138", "expression": "81 * 5", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 405", "prediction": 405, "gold": 405, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0139", "expression": "40 + 4 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 54", "prediction": 54, "gold": 76, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0140", "expression": "76 - 37", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 39", "prediction": 39, "gold": 39, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0141", "expression": "67 * 78 - 39", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 501", "prediction": 501, "gold": 5187, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0142", "expression": "59 * 6", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 354", "prediction": 354, "gold": 354, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0143", "expression": "33 * 75 - 88", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 240", "prediction": 240, "gold": 2387, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0144", "expression": "(99 - 62) * 3", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 105", "prediction": 105, "gold": 111, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0145", "expression": "50 + 2 * 2", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 54", "prediction": 54, "gold": 54, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0146", "expression": "90 * 8", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 720", "prediction": 720, "gold": 720, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0147", "expression": "77 + 5 * 6", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 83", "prediction": 83, "gold": 107, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0148", "expression": "31 + 91", "shape": "add", "difficulty": "easy", "completion": "FINAL: 122", "prediction": 122, "gold": 122, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0149", "expression": "80 + 6 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 74", "prediction": 74, "gold": 134, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0150", "expression": "(88 - 42) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 160", "prediction": 160, "gold": 368, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0151", "expression": "71 + 9 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 80", "prediction": 80, "gold": 152, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0152", "expression": "49 + 95", "shape": "add", "difficulty": "easy", "completion": "FINAL: 144", "prediction": 144, "gold": 144, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0153", "expression": "27 + 5 * 6", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 39", "prediction": 39, "gold": 57, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0154", "expression": "49 * 50 - 73", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 248", "prediction": 248, "gold": 2377, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0155", "expression": "35 * 66 - 69", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 2370", "prediction": 2370, "gold": 2241, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0156", "expression": "31 * 67 - 32", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 205", "prediction": 205, "gold": 2045, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0157", "expression": "47 * 76 - 57", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 3419", "prediction": 3419, "gold": 3515, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0158", "expression": "81 + 9 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 90", "prediction": 90, "gold": 162, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0159", "expression": "81 + 6 * 8", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 93", "prediction": 93, "gold": 129, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0160", "expression": "19 * 31 - 69", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 570", "prediction": 570, "gold": 520, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0161", "expression": "59 * 80 - 82", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 436", "prediction": 436, "gold": 4638, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0162", "expression": "(88 - 58) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 160", "prediction": 160, "gold": 240, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0163", "expression": "25 * 6", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 150", "prediction": 150, "gold": 150, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0164", "expression": "54 - 10", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 44", "prediction": 44, "gold": 44, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0165", "expression": "61 + 2 * 4", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 63", "prediction": 63, "gold": 69, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0166", "expression": "30 + 98", "shape": "add", "difficulty": "easy", "completion": "FINAL: 128", "prediction": 128, "gold": 128, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0167", "expression": "45 * 3", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 135", "prediction": 135, "gold": 135, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0168", "expression": "87 - 32", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 55", "prediction": 55, "gold": 55, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0169", "expression": "81 - 34", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 47", "prediction": 47, "gold": 47, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0170", "expression": "(62 - 13) * 7", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 409", "prediction": 409, "gold": 343, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0171", "expression": "58 + 67", "shape": "add", "difficulty": "easy", "completion": "FINAL: 125", "prediction": 125, "gold": 125, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0172", "expression": "34 * 7", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 238", "prediction": 238, "gold": 238, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0173", "expression": "15 + 56", "shape": "add", "difficulty": "easy", "completion": "FINAL: 71", "prediction": 71, "gold": 71, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0174", "expression": "11 + 4 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 53", "prediction": 53, "gold": 47, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0175", "expression": "91 * 7", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 637", "prediction": 637, "gold": 637, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0176", "expression": "52 + 2 * 7", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 60", "prediction": 60, "gold": 66, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0177", "expression": "49 + 6 * 8", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 53", "prediction": 53, "gold": 97, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0178", "expression": "17 + 5 * 8", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 43", "prediction": 43, "gold": 57, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0179", "expression": "(25 - 19) * 6", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 30", "prediction": 30, "gold": 36, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0180", "expression": "73 - 28", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 45", "prediction": 45, "gold": 45, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0181", "expression": "65 - 41", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 24", "prediction": 24, "gold": 24, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0182", "expression": "61 - 18", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 43", "prediction": 43, "gold": 43, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0183", "expression": "57 + 4 * 8", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 61", "prediction": 61, "gold": 89, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0184", "expression": "43 + 78", "shape": "add", "difficulty": "easy", "completion": "FINAL: 121", "prediction": 121, "gold": 121, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0185", "expression": "48 - 16", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 32", "prediction": 32, "gold": 32, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0186", "expression": "(79 - 42) * 6", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 108", "prediction": 108, "gold": 222, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0187", "expression": "32 + 7 * 8", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 50", "prediction": 50, "gold": 88, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0188", "expression": "78 * 88 - 27", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 690", "prediction": 690, "gold": 6837, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0189", "expression": "76 - 73", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 3", "prediction": 3, "gold": 3, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0190", "expression": "17 * 5", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 85", "prediction": 85, "gold": 85, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0191", "expression": "56 * 9", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 504", "prediction": 504, "gold": 504, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0192", "expression": "10 + 33", "shape": "add", "difficulty": "easy", "completion": "FINAL: 43", "prediction": 43, "gold": 43, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0193", "expression": "(62 - 36) * 2", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 108", "prediction": 108, "gold": 52, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0194", "expression": "36 + 2 * 8", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 50", "prediction": 50, "gold": 52, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0195", "expression": "79 * 97 - 43", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 680", "prediction": 680, "gold": 7620, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0196", "expression": "(86 - 86) * 6", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 0", "prediction": 0, "gold": 0, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0197", "expression": "31 + 6 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 55", "prediction": 55, "gold": 85, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0198", "expression": "(66 - 30) * 7", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 150", "prediction": 150, "gold": 252, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0199", "expression": "37 * 3", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 111", "prediction": 111, "gold": 111, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0200", "expression": "75 - 67", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 8", "prediction": 8, "gold": 8, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0201", "expression": "(51 - 50) * 7", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 30", "prediction": 30, "gold": 7, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0202", "expression": "14 * 4", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 56", "prediction": 56, "gold": 56, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0203", "expression": "79 - 32", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 47", "prediction": 47, "gold": 47, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0204", "expression": "(52 - 25) * 7", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 109", "prediction": 109, "gold": 189, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0205", "expression": "81 * 3", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 243", "prediction": 243, "gold": 243, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0206", "expression": "69 - 50", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 19", "prediction": 19, "gold": 19, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0207", "expression": "(56 - 26) * 5", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 100", "prediction": 100, "gold": 150, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0208", "expression": "42 * 66 - 35", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 270", "prediction": 270, "gold": 2737, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0209", "expression": "18 * 25 - 60", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 390", "prediction": 390, "gold": 390, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0210", "expression": "64 - 44", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 10", "prediction": 10, "gold": 20, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0211", "expression": "48 * 64 - 67", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 305", "prediction": 305, "gold": 3005, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0212", "expression": "47 * 70 - 90", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 3130", "prediction": 3130, "gold": 3200, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0213", "expression": "61 - 31", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 30", "prediction": 30, "gold": 30, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0214", "expression": "59 - 54", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 5\n\nExplanation:\nTo calculate 59 - 54 using the standard order of operations (PEMDAS/BODMAS), we follow these steps:\n\n1. Subtract 54 from 59.\n   59 - 54 = 5\n\nFinal Answer: 5", "prediction": -999999, "gold": 5, "new_tokens": 64, "hit_limit": true}
+{"id": "validation_0215", "expression": "(44 - 17) * 9", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 50", "prediction": 50, "gold": 243, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0216", "expression": "(38 - 23) * 6", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 108", "prediction": 108, "gold": 90, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0217", "expression": "(21 - 11) * 5", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 30", "prediction": 30, "gold": 50, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0218", "expression": "55 + 5 * 6", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 71", "prediction": 71, "gold": 85, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0219", "expression": "82 + 4 * 7", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 60", "prediction": 60, "gold": 110, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0220", "expression": "29 - 15", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 14", "prediction": 14, "gold": 14, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0221", "expression": "28 * 76 - 76", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 1908", "prediction": 1908, "gold": 2052, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0222", "expression": "21 + 5 * 6", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 37", "prediction": 37, "gold": 51, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0223", "expression": "92 - 45", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 47", "prediction": 47, "gold": 47, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0224", "expression": "56 + 5 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 71", "prediction": 71, "gold": 101, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0225", "expression": "88 - 85", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 3", "prediction": 3, "gold": 3, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0226", "expression": "(79 - 39) * 6", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 108", "prediction": 108, "gold": 240, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0227", "expression": "17 * 74 - 81", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 1259", "prediction": 1259, "gold": 1177, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0228", "expression": "(53 - 13) * 9", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 408", "prediction": 408, "gold": 360, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0229", "expression": "96 - 91", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 5", "prediction": 5, "gold": 5, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0230", "expression": "12 + 58", "shape": "add", "difficulty": "easy", "completion": "FINAL: 70", "prediction": 70, "gold": 70, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0231", "expression": "(84 - 50) * 4", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 160", "prediction": 160, "gold": 136, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0232", "expression": "14 + 33", "shape": "add", "difficulty": "easy", "completion": "FINAL: 47", "prediction": 47, "gold": 47, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0233", "expression": "(81 - 45) * 9", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 360", "prediction": 360, "gold": 324, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0234", "expression": "15 * 15 - 63", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 270", "prediction": 270, "gold": 162, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0235", "expression": "26 * 86 - 69", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 2158", "prediction": 2158, "gold": 2167, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0236", "expression": "45 - 40", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 5", "prediction": 5, "gold": 5, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0237", "expression": "15 + 68", "shape": "add", "difficulty": "easy", "completion": "FINAL: 83", "prediction": 83, "gold": 83, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0238", "expression": "29 * 52 - 43", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 130", "prediction": 130, "gold": 1465, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0239", "expression": "26 * 4", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 108", "prediction": 108, "gold": 104, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0240", "expression": "27 + 65", "shape": "add", "difficulty": "easy", "completion": "FINAL: 92", "prediction": 92, "gold": 92, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0241", "expression": "(81 - 62) * 2", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 30", "prediction": 30, "gold": 38, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0242", "expression": "47 * 3", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 141", "prediction": 141, "gold": 141, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0243", "expression": "40 + 71", "shape": "add", "difficulty": "easy", "completion": "FINAL: 111", "prediction": 111, "gold": 111, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0244", "expression": "28 * 46 - 56", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 1308", "prediction": 1308, "gold": 1232, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0245", "expression": "26 + 81", "shape": "add", "difficulty": "easy", "completion": "FINAL: 107", "prediction": 107, "gold": 107, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0246", "expression": "65 - 49", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 16", "prediction": 16, "gold": 16, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0247", "expression": "10 * 85 - 92", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 73", "prediction": 73, "gold": 758, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0248", "expression": "70 * 87 - 34", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 619", "prediction": 619, "gold": 6056, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0249", "expression": "(72 - 41) * 5", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 90", "prediction": 90, "gold": 155, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0250", "expression": "28 - 16", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 12", "prediction": 12, "gold": 12, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0251", "expression": "60 - 40", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 28", "prediction": 28, "gold": 20, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0252", "expression": "90 - 80", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 10", "prediction": 10, "gold": 10, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0253", "expression": "32 + 4 * 7", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 50", "prediction": 50, "gold": 60, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0254", "expression": "24 - 17", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 7", "prediction": 7, "gold": 7, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0255", "expression": "17 - 10", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 7", "prediction": 7, "gold": 7, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0256", "expression": "36 * 8", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 304", "prediction": 304, "gold": 288, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0257", "expression": "29 + 49", "shape": "add", "difficulty": "easy", "completion": "FINAL: 78", "prediction": 78, "gold": 78, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0258", "expression": "49 + 96", "shape": "add", "difficulty": "easy", "completion": "FINAL: 145", "prediction": 145, "gold": 145, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0259", "expression": "(73 - 30) * 7", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 185", "prediction": 185, "gold": 301, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0260", "expression": "56 * 6", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 336", "prediction": 336, "gold": 336, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0261", "expression": "35 + 4 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 69", "prediction": 69, "gold": 71, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0262", "expression": "37 - 29", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 8", "prediction": 8, "gold": 8, "new_tokens": 5, "hit_limit": false}
+{"id": "validation_0263", "expression": "40 * 93 - 15", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 378", "prediction": 378, "gold": 3705, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0264", "expression": "83 + 3 * 9", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 83 + 3 * 9 = 102", "prediction": -999999, "gold": 110, "new_tokens": 17, "hit_limit": false}
+{"id": "validation_0265", "expression": "(41 - 19) * 5", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 60", "prediction": 60, "gold": 110, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0266", "expression": "27 * 7", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 189", "prediction": 189, "gold": 189, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0267", "expression": "84 - 61", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 23", "prediction": 23, "gold": 23, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0268", "expression": "27 * 71 - 58", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 1939", "prediction": 1939, "gold": 1859, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0269", "expression": "(68 - 15) * 5", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 300", "prediction": 300, "gold": 265, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0270", "expression": "29 + 56", "shape": "add", "difficulty": "easy", "completion": "FINAL: 85", "prediction": 85, "gold": 85, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0271", "expression": "31 + 86", "shape": "add", "difficulty": "easy", "completion": "FINAL: 117", "prediction": 117, "gold": 117, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0272", "expression": "(66 - 26) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 100", "prediction": 100, "gold": 320, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0273", "expression": "25 + 3 * 4", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 29", "prediction": 29, "gold": 37, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0274", "expression": "11 + 88", "shape": "add", "difficulty": "easy", "completion": "FINAL: 99", "prediction": 99, "gold": 99, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0275", "expression": "53 + 3 * 4", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 57", "prediction": 57, "gold": 65, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0276", "expression": "10 * 4", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 42", "prediction": 42, "gold": 40, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0277", "expression": "(67 - 57) * 8", "shape": "paren_mul", "difficulty": "hard", "completion": "FINAL: 109", "prediction": 109, "gold": 80, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0278", "expression": "61 + 3 * 4", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 57", "prediction": 57, "gold": 73, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0279", "expression": "59 * 72 - 55", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 3810", "prediction": 3810, "gold": 4193, "new_tokens": 8, "hit_limit": false}
+{"id": "validation_0280", "expression": "57 + 3 * 3", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 60", "prediction": 60, "gold": 66, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0281", "expression": "44 - 31", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 13", "prediction": 13, "gold": 13, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0282", "expression": "90 - 19", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 71", "prediction": 71, "gold": 71, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0283", "expression": "52 + 86", "shape": "add", "difficulty": "easy", "completion": "FINAL: 138", "prediction": 138, "gold": 138, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0284", "expression": "44 + 3 * 8", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 52", "prediction": 52, "gold": 68, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0285", "expression": "21 + 93", "shape": "add", "difficulty": "easy", "completion": "FINAL: 114", "prediction": 114, "gold": 114, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0286", "expression": "65 * 85 - 10", "shape": "mul_sub", "difficulty": "hard", "completion": "FINAL: 530", "prediction": 530, "gold": 5515, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0287", "expression": "42 * 4", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 170", "prediction": 170, "gold": 168, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0288", "expression": "83 * 2", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 166", "prediction": 166, "gold": 166, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0289", "expression": "16 * 6", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 96", "prediction": 96, "gold": 96, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0290", "expression": "87 + 4 * 5", "shape": "add_mul", "difficulty": "medium", "completion": "FINAL: 63", "prediction": 63, "gold": 107, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0291", "expression": "36 * 4", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 144", "prediction": 144, "gold": 144, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0292", "expression": "73 - 61", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 12", "prediction": 12, "gold": 12, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0293", "expression": "53 * 2", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 106", "prediction": 106, "gold": 106, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0294", "expression": "11 + 35", "shape": "add", "difficulty": "easy", "completion": "FINAL: 46", "prediction": 46, "gold": 46, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0295", "expression": "94 * 2", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 188", "prediction": 188, "gold": 188, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0296", "expression": "58 - 13", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 45", "prediction": 45, "gold": 45, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0297", "expression": "83 - 65", "shape": "sub", "difficulty": "easy", "completion": "FINAL: 18", "prediction": 18, "gold": 18, "new_tokens": 6, "hit_limit": false}
+{"id": "validation_0298", "expression": "72 * 6", "shape": "mul", "difficulty": "medium", "completion": "FINAL: 432", "prediction": 432, "gold": 432, "new_tokens": 7, "hit_limit": false}
+{"id": "validation_0299", "expression": "69 + 75", "shape": "add", "difficulty": "easy", "completion": "FINAL: 144", "prediction": 144, "gold": 144, "new_tokens": 7, "hit_limit": false}

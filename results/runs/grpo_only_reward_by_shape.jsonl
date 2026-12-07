@@ -1,0 +1,450 @@
+{"call": 1, "by_shape": {"mul_sub": [16, 0, 11], "add": [8, 0, 7], "sub": [8, 2, 4]}, "mean_chars": 67.1875}
+{"call": 2, "by_shape": {"mul_sub": [16, 0, 9], "sub": [8, 2, 3], "mul": [8, 1, 7]}, "mean_chars": 75.46875}
+{"call": 3, "by_shape": {"add": [8, 2, 2], "paren_mul": [8, 4, 1], "add_mul": [16, 2, 11]}, "mean_chars": 73.21875}
+{"call": 4, "by_shape": {"mul": [16, 3, 10], "mul_sub": [8, 0, 4], "paren_mul": [8, 4, 3]}, "mean_chars": 83.4375}
+{"call": 5, "by_shape": {"mul_sub": [8, 0, 5], "add_mul": [8, 3, 3], "paren_mul": [8, 6, 1], "mul": [8, 3, 4]}, "mean_chars": 72.8125}
+{"call": 6, "by_shape": {"paren_mul": [16, 6, 8], "add_mul": [8, 2, 5], "mul_sub": [8, 2, 4]}, "mean_chars": 78.78125}
+{"call": 7, "by_shape": {"mul": [16, 4, 8], "add_mul": [8, 2, 4], "sub": [8, 3, 4]}, "mean_chars": 92.5625}
+{"call": 8, "by_shape": {"mul_sub": [8, 1, 5], "add_mul": [8, 3, 2], "sub": [8, 2, 5], "mul": [8, 2, 3]}, "mean_chars": 86.375}
+{"call": 9, "by_shape": {"sub": [16, 2, 7], "mul": [8, 1, 7], "paren_mul": [8, 3, 5]}, "mean_chars": 70.53125}
+{"call": 10, "by_shape": {"paren_mul": [24, 13, 7], "sub": [8, 3, 5]}, "mean_chars": 41.8125}
+{"call": 11, "by_shape": {"paren_mul": [8, 1, 7], "add_mul": [8, 5, 2], "mul": [8, 0, 3], "sub": [8, 2, 6]}, "mean_chars": 56.65625}
+{"call": 12, "by_shape": {"add_mul": [16, 4, 7], "paren_mul": [16, 11, 5]}, "mean_chars": 62.65625}
+{"call": 13, "by_shape": {"paren_mul": [8, 7, 1], "add": [8, 2, 3], "sub": [8, 2, 4], "add_mul": [8, 2, 5]}, "mean_chars": 39.25}
+{"call": 14, "by_shape": {"add": [16, 5, 5], "mul": [8, 2, 1], "add_mul": [8, 3, 3]}, "mean_chars": 40.25}
+{"call": 15, "by_shape": {"sub": [16, 5, 9], "add": [8, 2, 0], "mul": [8, 3, 2]}, "mean_chars": 41.5625}
+{"call": 16, "by_shape": {"mul": [8, 2, 1], "add_mul": [16, 6, 2], "paren_mul": [8, 7, 0]}, "mean_chars": 48.96875}
+{"call": 17, "by_shape": {"paren_mul": [16, 13, 3], "mul_sub": [16, 0, 6]}, "mean_chars": 64.15625}
+{"call": 18, "by_shape": {"mul_sub": [8, 1, 2], "sub": [8, 3, 2], "add": [8, 5, 1], "add_mul": [8, 1, 4]}, "mean_chars": 51.875}
+{"call": 19, "by_shape": {"paren_mul": [8, 5, 1], "sub": [8, 7, 0], "mul": [16, 9, 0]}, "mean_chars": 42.1875}
+{"call": 20, "by_shape": {"add": [16, 9, 5], "mul": [8, 6, 2], "add_mul": [8, 2, 3]}, "mean_chars": 45.71875}
+{"call": 21, "by_shape": {"mul_sub": [16, 2, 1], "mul": [8, 5, 2], "paren_mul": [8, 4, 2]}, "mean_chars": 48.03125}
+{"call": 22, "by_shape": {"paren_mul": [16, 15, 0], "add": [8, 6, 1], "sub": [8, 6, 2]}, "mean_chars": 33.03125}
+{"call": 23, "by_shape": {"add": [16, 15, 1], "sub": [8, 8, 0], "mul": [8, 6, 0]}, "mean_chars": 23.53125}
+{"call": 24, "by_shape": {"mul": [16, 8, 1], "sub": [8, 8, 0], "add": [8, 6, 2]}, "mean_chars": 38.625}
+{"call": 25, "by_shape": {"mul_sub": [8, 3, 0], "add_mul": [8, 6, 0], "add": [8, 5, 0], "sub": [8, 8, 0]}, "mean_chars": 32.46875}
+{"call": 26, "by_shape": {"paren_mul": [16, 14, 1], "add_mul": [8, 4, 0], "mul_sub": [8, 0, 1]}, "mean_chars": 38.71875}
+{"call": 27, "by_shape": {"sub": [8, 5, 0], "mul": [8, 8, 0], "paren_mul": [8, 4, 0], "add_mul": [8, 2, 1]}, "mean_chars": 33.875}
+{"call": 28, "by_shape": {"mul_sub": [8, 6, 0], "add_mul": [16, 9, 1], "sub": [8, 6, 1]}, "mean_chars": 34.75}
+{"call": 29, "by_shape": {"sub": [16, 16, 0], "mul": [8, 6, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 27.34375}
+{"call": 30, "by_shape": {"add": [8, 7, 0], "add_mul": [16, 6, 0], "sub": [8, 6, 1]}, "mean_chars": 28.84375}
+{"call": 31, "by_shape": {"sub": [16, 15, 0], "add": [16, 15, 1]}, "mean_chars": 22.375}
+{"call": 32, "by_shape": {"paren_mul": [8, 6, 0], "sub": [24, 20, 2]}, "mean_chars": 26.25}
+{"call": 33, "by_shape": {"add": [8, 8, 0], "mul_sub": [8, 0, 1], "paren_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 31.03125}
+{"call": 34, "by_shape": {"paren_mul": [8, 6, 0], "sub": [8, 8, 0], "mul": [8, 8, 0], "add_mul": [8, 4, 0]}, "mean_chars": 29.0}
+{"call": 35, "by_shape": {"add_mul": [8, 4, 1], "sub": [8, 7, 1], "paren_mul": [16, 15, 0]}, "mean_chars": 32.875}
+{"call": 36, "by_shape": {"paren_mul": [8, 7, 0], "add_mul": [8, 6, 0], "sub": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 28.03125}
+{"call": 37, "by_shape": {"add": [8, 8, 0], "mul_sub": [24, 8, 1]}, "mean_chars": 34.15625}
+{"call": 38, "by_shape": {"add": [8, 8, 0], "mul_sub": [16, 10, 0], "mul": [8, 6, 0]}, "mean_chars": 33.0}
+{"call": 39, "by_shape": {"mul": [8, 7, 0], "sub": [16, 16, 0], "add": [8, 8, 0]}, "mean_chars": 22.90625}
+{"call": 40, "by_shape": {"mul_sub": [8, 2, 0], "paren_mul": [8, 8, 0], "mul": [8, 7, 0], "add_mul": [8, 1, 1]}, "mean_chars": 31.875}
+{"call": 41, "by_shape": {"add": [16, 16, 0], "paren_mul": [8, 8, 0], "mul": [8, 7, 0]}, "mean_chars": 26.71875}
+{"call": 42, "by_shape": {"add_mul": [8, 4, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0], "mul_sub": [8, 2, 0]}, "mean_chars": 31.5}
+{"call": 43, "by_shape": {"mul": [8, 8, 0], "add": [16, 16, 0], "sub": [8, 3, 0]}, "mean_chars": 22.5625}
+{"call": 44, "by_shape": {"paren_mul": [16, 15, 1], "add_mul": [8, 5, 0], "sub": [8, 8, 0]}, "mean_chars": 32.5}
+{"call": 45, "by_shape": {"sub": [8, 8, 0], "add_mul": [8, 8, 0], "paren_mul": [16, 14, 0]}, "mean_chars": 32.6875}
+{"call": 46, "by_shape": {"add_mul": [16, 14, 0], "add": [8, 8, 0], "paren_mul": [8, 7, 0]}, "mean_chars": 32.53125}
+{"call": 47, "by_shape": {"mul_sub": [16, 11, 2], "add_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 36.9375}
+{"call": 48, "by_shape": {"mul": [8, 8, 0], "add": [8, 8, 0], "paren_mul": [16, 16, 0]}, "mean_chars": 30.34375}
+{"call": 49, "by_shape": {"mul": [8, 8, 0], "add": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 26.875}
+{"call": 50, "by_shape": {"mul_sub": [24, 14, 1], "add_mul": [8, 8, 0]}, "mean_chars": 41.59375}
+{"call": 51, "by_shape": {"mul": [8, 8, 0], "add": [16, 16, 0], "add_mul": [8, 6, 0]}, "mean_chars": 24.875}
+{"call": 52, "by_shape": {"paren_mul": [8, 8, 0], "add_mul": [16, 15, 0], "mul": [8, 8, 0]}, "mean_chars": 32.5625}
+{"call": 53, "by_shape": {"mul_sub": [24, 15, 0], "add": [8, 8, 0]}, "mean_chars": 38.5}
+{"call": 54, "by_shape": {"add_mul": [8, 8, 0], "mul_sub": [16, 10, 0], "mul": [8, 8, 0]}, "mean_chars": 37.5625}
+{"call": 55, "by_shape": {"sub": [8, 8, 0], "add": [8, 8, 0], "mul": [8, 8, 0], "add_mul": [8, 7, 1]}, "mean_chars": 28.375}
+{"call": 56, "by_shape": {"paren_mul": [16, 16, 0], "sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 33.0625}
+{"call": 57, "by_shape": {"add_mul": [8, 8, 0], "sub": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 29.0}
+{"call": 58, "by_shape": {"add": [24, 23, 1], "sub": [8, 8, 0]}, "mean_chars": 21.71875}
+{"call": 59, "by_shape": {"add_mul": [8, 8, 0], "sub": [16, 11, 0], "mul": [8, 8, 0]}, "mean_chars": 26.34375}
+{"call": 60, "by_shape": {"mul_sub": [8, 1, 0], "mul": [8, 8, 0], "sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 30.84375}
+{"call": 61, "by_shape": {"paren_mul": [8, 8, 0], "add": [8, 7, 0], "mul_sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 36.625}
+{"call": 62, "by_shape": {"add_mul": [8, 8, 0], "sub": [8, 8, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 30.5}
+{"call": 63, "by_shape": {"paren_mul": [16, 16, 0], "mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 29.78125}
+{"call": 64, "by_shape": {"mul": [16, 16, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 25.78125}
+{"call": 65, "by_shape": {"mul_sub": [16, 8, 2], "add_mul": [16, 16, 0]}, "mean_chars": 42.9375}
+{"call": 66, "by_shape": {"sub": [8, 8, 0], "mul_sub": [8, 1, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 29.9375}
+{"call": 67, "by_shape": {"paren_mul": [8, 5, 0], "add": [8, 8, 0], "mul_sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 35.0625}
+{"call": 68, "by_shape": {"paren_mul": [8, 8, 0], "mul_sub": [16, 2, 0], "sub": [8, 8, 0]}, "mean_chars": 36.0625}
+{"call": 69, "by_shape": {"paren_mul": [8, 8, 0], "mul": [8, 8, 0], "add_mul": [16, 16, 0]}, "mean_chars": 32.0}
+{"call": 70, "by_shape": {"add": [16, 16, 0], "paren_mul": [16, 16, 0]}, "mean_chars": 30.03125}
+{"call": 71, "by_shape": {"mul": [16, 15, 0], "paren_mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 30.3125}
+{"call": 72, "by_shape": {"sub": [16, 16, 0], "paren_mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 30.0}
+{"call": 73, "by_shape": {"paren_mul": [8, 8, 0], "mul": [16, 15, 0], "sub": [8, 8, 0]}, "mean_chars": 27.9375}
+{"call": 74, "by_shape": {"paren_mul": [16, 16, 0], "add": [16, 14, 0]}, "mean_chars": 29.9375}
+{"call": 75, "by_shape": {"mul": [8, 8, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 2, 0]}, "mean_chars": 29.90625}
+{"call": 76, "by_shape": {"paren_mul": [8, 8, 0], "mul_sub": [8, 0, 0], "sub": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 30.5}
+{"call": 77, "by_shape": {"paren_mul": [16, 16, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 34.15625}
+{"call": 78, "by_shape": {"paren_mul": [8, 8, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 30.0}
+{"call": 79, "by_shape": {"mul_sub": [16, 16, 0], "paren_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 36.15625}
+{"call": 80, "by_shape": {"paren_mul": [16, 16, 0], "sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 29.90625}
+{"call": 81, "by_shape": {"mul": [8, 8, 0], "mul_sub": [16, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 32.75}
+{"call": 82, "by_shape": {"sub": [8, 8, 0], "add_mul": [8, 8, 0], "paren_mul": [16, 16, 0]}, "mean_chars": 33.5625}
+{"call": 83, "by_shape": {"add_mul": [16, 16, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 33.15625}
+{"call": 84, "by_shape": {"sub": [16, 16, 0], "add_mul": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 28.5625}
+{"call": 85, "by_shape": {"mul_sub": [8, 8, 0], "add_mul": [16, 16, 0], "add": [8, 8, 0]}, "mean_chars": 34.25}
+{"call": 86, "by_shape": {"sub": [16, 16, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 31.5}
+{"call": 87, "by_shape": {"paren_mul": [16, 16, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 33.15625}
+{"call": 88, "by_shape": {"add_mul": [32, 32, 0]}, "mean_chars": 35.96875}
+{"call": 89, "by_shape": {"mul_sub": [16, 16, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 35.40625}
+{"call": 90, "by_shape": {"sub": [16, 16, 0], "mul_sub": [8, 7, 1], "add_mul": [8, 8, 0]}, "mean_chars": 31.125}
+{"call": 91, "by_shape": {"mul_sub": [8, 0, 0], "paren_mul": [16, 15, 0], "mul": [8, 5, 0]}, "mean_chars": 34.53125}
+{"call": 92, "by_shape": {"add": [16, 16, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 32.40625}
+{"call": 93, "by_shape": {"add_mul": [24, 24, 0], "add": [8, 8, 0]}, "mean_chars": 32.96875}
+{"call": 94, "by_shape": {"mul_sub": [8, 8, 0], "paren_mul": [8, 8, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 31.0}
+{"call": 95, "by_shape": {"add_mul": [8, 8, 0], "add": [8, 8, 0], "mul_sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 35.75}
+{"call": 96, "by_shape": {"mul_sub": [16, 14, 0], "add_mul": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 38.875}
+{"call": 97, "by_shape": {"mul": [8, 8, 0], "add": [8, 7, 0], "sub": [16, 16, 0]}, "mean_chars": 22.1875}
+{"call": 98, "by_shape": {"sub": [16, 15, 0], "mul": [8, 7, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 26.1875}
+{"call": 99, "by_shape": {"add": [24, 24, 0], "add_mul": [8, 8, 0]}, "mean_chars": 26.75}
+{"call": 100, "by_shape": {"add_mul": [8, 8, 0], "mul": [8, 8, 0], "add": [8, 8, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 30.5}
+{"call": 101, "by_shape": {"paren_mul": [8, 8, 0], "add": [8, 8, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 29.46875}
+{"call": 102, "by_shape": {"mul": [8, 8, 0], "sub": [8, 8, 0], "mul_sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 26.6875}
+{"call": 103, "by_shape": {"paren_mul": [8, 8, 0], "add": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 30.125}
+{"call": 104, "by_shape": {"mul_sub": [8, 3, 0], "paren_mul": [8, 8, 0], "mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 30.875}
+{"call": 105, "by_shape": {"mul": [8, 8, 0], "add": [16, 16, 0], "mul_sub": [8, 6, 0]}, "mean_chars": 27.53125}
+{"call": 106, "by_shape": {"add_mul": [8, 8, 0], "mul": [8, 8, 0], "sub": [16, 16, 0]}, "mean_chars": 25.03125}
+{"call": 107, "by_shape": {"mul_sub": [8, 5, 0], "sub": [8, 8, 0], "mul": [16, 16, 0]}, "mean_chars": 27.75}
+{"call": 108, "by_shape": {"paren_mul": [8, 8, 0], "mul_sub": [8, 0, 0], "add_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 34.25}
+{"call": 109, "by_shape": {"add_mul": [16, 16, 0], "mul": [8, 8, 0], "paren_mul": [8, 7, 0]}, "mean_chars": 32.625}
+{"call": 110, "by_shape": {"mul": [8, 8, 0], "add": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 26.125}
+{"call": 111, "by_shape": {"add": [8, 8, 0], "mul_sub": [8, 0, 0], "mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 27.0}
+{"call": 112, "by_shape": {"mul_sub": [16, 0, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 36.25}
+{"call": 113, "by_shape": {"add": [16, 16, 0], "mul_sub": [8, 2, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 30.71875}
+{"call": 114, "by_shape": {"paren_mul": [16, 16, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 30.59375}
+{"call": 115, "by_shape": {"add_mul": [8, 8, 0], "add": [16, 16, 0], "sub": [8, 8, 0]}, "mean_chars": 26.75}
+{"call": 116, "by_shape": {"paren_mul": [8, 8, 0], "add": [8, 8, 0], "mul_sub": [8, 7, 0], "sub": [8, 8, 0]}, "mean_chars": 31.34375}
+{"call": 117, "by_shape": {"paren_mul": [8, 6, 0], "mul": [8, 8, 0], "sub": [8, 8, 0], "mul_sub": [8, 2, 0]}, "mean_chars": 31.1875}
+{"call": 118, "by_shape": {"mul_sub": [8, 8, 0], "sub": [8, 8, 0], "mul": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 30.46875}
+{"call": 119, "by_shape": {"sub": [16, 16, 0], "mul_sub": [8, 3, 0], "add_mul": [8, 8, 0]}, "mean_chars": 30.5}
+{"call": 120, "by_shape": {"add": [8, 8, 0], "sub": [8, 8, 0], "mul": [8, 8, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 27.5}
+{"call": 121, "by_shape": {"sub": [8, 8, 0], "paren_mul": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 33.1875}
+{"call": 122, "by_shape": {"paren_mul": [16, 16, 0], "mul": [16, 16, 0]}, "mean_chars": 28.6875}
+{"call": 123, "by_shape": {"sub": [16, 16, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 25.0}
+{"call": 124, "by_shape": {"paren_mul": [16, 16, 0], "sub": [8, 8, 0], "mul_sub": [8, 2, 0]}, "mean_chars": 32.375}
+{"call": 125, "by_shape": {"add": [8, 8, 0], "mul_sub": [8, 4, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 34.0}
+{"call": 126, "by_shape": {"mul": [16, 16, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 4, 0]}, "mean_chars": 30.625}
+{"call": 127, "by_shape": {"add": [8, 8, 0], "mul_sub": [8, 1, 0], "add_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 30.4375}
+{"call": 128, "by_shape": {"paren_mul": [16, 16, 0], "sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 29.34375}
+{"call": 129, "by_shape": {"paren_mul": [8, 8, 0], "mul": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 28.75}
+{"call": 130, "by_shape": {"add": [24, 24, 0], "add_mul": [8, 8, 0]}, "mean_chars": 26.75}
+{"call": 131, "by_shape": {"add_mul": [8, 8, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0], "mul_sub": [8, 3, 0]}, "mean_chars": 33.875}
+{"call": 132, "by_shape": {"add_mul": [24, 24, 0], "mul": [8, 8, 0]}, "mean_chars": 32.5}
+{"call": 133, "by_shape": {"add_mul": [16, 16, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 29.25}
+{"call": 134, "by_shape": {"add_mul": [8, 8, 0], "mul_sub": [16, 14, 0], "mul": [8, 8, 0]}, "mean_chars": 36.0}
+{"call": 135, "by_shape": {"add_mul": [8, 8, 0], "paren_mul": [8, 8, 0], "mul": [8, 6, 0], "add": [8, 8, 0]}, "mean_chars": 29.40625}
+{"call": 136, "by_shape": {"add_mul": [8, 8, 0], "sub": [8, 8, 0], "mul_sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 34.28125}
+{"call": 137, "by_shape": {"add_mul": [8, 8, 0], "mul_sub": [8, 0, 0], "paren_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 35.0625}
+{"call": 138, "by_shape": {"mul_sub": [8, 0, 0], "paren_mul": [8, 8, 0], "mul": [16, 16, 0]}, "mean_chars": 31.03125}
+{"call": 139, "by_shape": {"mul_sub": [8, 8, 0], "add": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 29.78125}
+{"call": 140, "by_shape": {"mul_sub": [16, 3, 0], "paren_mul": [16, 16, 0]}, "mean_chars": 39.15625}
+{"call": 141, "by_shape": {"mul": [8, 8, 0], "add_mul": [16, 16, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 33.5}
+{"call": 142, "by_shape": {"add_mul": [16, 16, 0], "add": [8, 8, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 34.75}
+{"call": 143, "by_shape": {"mul_sub": [8, 0, 0], "add_mul": [16, 16, 0], "sub": [8, 8, 0]}, "mean_chars": 34.25}
+{"call": 144, "by_shape": {"mul": [16, 16, 0], "mul_sub": [8, 0, 0], "add_mul": [8, 8, 0]}, "mean_chars": 31.0}
+{"call": 145, "by_shape": {"add_mul": [16, 16, 0], "paren_mul": [16, 16, 0]}, "mean_chars": 36.625}
+{"call": 146, "by_shape": {"add_mul": [8, 6, 0], "add": [8, 8, 0], "sub": [16, 16, 0]}, "mean_chars": 25.8125}
+{"call": 147, "by_shape": {"mul_sub": [8, 5, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 34.75}
+{"call": 148, "by_shape": {"mul_sub": [16, 8, 0], "mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 31.90625}
+{"call": 149, "by_shape": {"mul_sub": [8, 1, 0], "add_mul": [8, 8, 0], "paren_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 34.125}
+{"call": 150, "by_shape": {"mul": [8, 8, 0], "mul_sub": [8, 8, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 30.375}
+{"call": 151, "by_shape": {"mul_sub": [8, 2, 0], "add": [8, 8, 0], "mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 27.5}
+{"call": 152, "by_shape": {"paren_mul": [16, 16, 0], "mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 29.875}
+{"call": 153, "by_shape": {"mul": [16, 16, 0], "add_mul": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 28.875}
+{"call": 154, "by_shape": {"sub": [16, 16, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 26.25}
+{"call": 155, "by_shape": {"add_mul": [16, 16, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 37.5625}
+{"call": 156, "by_shape": {"mul": [8, 8, 0], "paren_mul": [8, 8, 0], "add_mul": [16, 16, 0]}, "mean_chars": 32.8125}
+{"call": 157, "by_shape": {"mul": [16, 16, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 25.25}
+{"call": 158, "by_shape": {"mul": [8, 8, 0], "mul_sub": [8, 0, 0], "paren_mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 34.71875}
+{"call": 159, "by_shape": {"mul_sub": [8, 0, 0], "add": [8, 8, 0], "mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 28.0}
+{"call": 160, "by_shape": {"add": [16, 16, 0], "sub": [16, 16, 0]}, "mean_chars": 23.0}
+{"call": 161, "by_shape": {"paren_mul": [8, 8, 0], "mul_sub": [8, 2, 0], "add_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 33.75}
+{"call": 162, "by_shape": {"add": [8, 8, 0], "mul_sub": [8, 8, 0], "paren_mul": [16, 16, 0]}, "mean_chars": 34.71875}
+{"call": 163, "by_shape": {"mul_sub": [8, 8, 0], "paren_mul": [8, 8, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 33.9375}
+{"call": 164, "by_shape": {"paren_mul": [8, 8, 0], "add": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 27.3125}
+{"call": 165, "by_shape": {"mul": [16, 16, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 26.375}
+{"call": 166, "by_shape": {"mul_sub": [8, 0, 0], "mul": [8, 8, 0], "sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 31.25}
+{"call": 167, "by_shape": {"add": [8, 8, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 29.4375}
+{"call": 168, "by_shape": {"mul_sub": [16, 16, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 35.5}
+{"call": 169, "by_shape": {"mul_sub": [16, 9, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 35.0}
+{"call": 170, "by_shape": {"paren_mul": [8, 8, 0], "add": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 26.625}
+{"call": 171, "by_shape": {"add": [8, 8, 0], "mul": [8, 8, 0], "mul_sub": [8, 0, 0], "sub": [8, 8, 0]}, "mean_chars": 27.0}
+{"call": 172, "by_shape": {"sub": [16, 16, 0], "add_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 25.5}
+{"call": 173, "by_shape": {"mul": [16, 16, 0], "mul_sub": [8, 7, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 31.9375}
+{"call": 174, "by_shape": {"add": [8, 8, 0], "paren_mul": [8, 7, 0], "sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 29.125}
+{"call": 175, "by_shape": {"paren_mul": [8, 8, 0], "add": [8, 8, 0], "mul_sub": [16, 9, 0]}, "mean_chars": 36.875}
+{"call": 176, "by_shape": {"mul_sub": [8, 8, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 34.0}
+{"call": 177, "by_shape": {"mul": [8, 8, 0], "sub": [8, 8, 0], "add": [8, 8, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 26.6875}
+{"call": 178, "by_shape": {"add_mul": [8, 8, 0], "mul_sub": [8, 1, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 31.25}
+{"call": 179, "by_shape": {"mul_sub": [16, 10, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 36.53125}
+{"call": 180, "by_shape": {"mul": [8, 8, 0], "sub": [8, 8, 0], "add": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 25.5}
+{"call": 181, "by_shape": {"mul": [16, 16, 0], "mul_sub": [8, 7, 0], "add_mul": [8, 8, 0]}, "mean_chars": 31.5}
+{"call": 182, "by_shape": {"paren_mul": [8, 8, 0], "mul_sub": [8, 1, 0], "add": [16, 16, 0]}, "mean_chars": 30.4375}
+{"call": 183, "by_shape": {"mul": [8, 8, 0], "add": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 26.53125}
+{"call": 184, "by_shape": {"sub": [8, 8, 0], "mul": [8, 8, 0], "mul_sub": [8, 8, 0], "add_mul": [8, 6, 0]}, "mean_chars": 29.75}
+{"call": 185, "by_shape": {"add_mul": [8, 8, 0], "mul": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 28.9375}
+{"call": 186, "by_shape": {"add": [16, 16, 0], "add_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 26.0}
+{"call": 187, "by_shape": {"paren_mul": [16, 16, 0], "mul": [8, 8, 0], "mul_sub": [8, 1, 0]}, "mean_chars": 34.59375}
+{"call": 188, "by_shape": {"sub": [8, 8, 0], "add": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 22.75}
+{"call": 189, "by_shape": {"sub": [8, 8, 0], "paren_mul": [8, 8, 0], "add": [8, 8, 0], "add_mul": [8, 7, 0]}, "mean_chars": 29.71875}
+{"call": 190, "by_shape": {"paren_mul": [8, 8, 0], "sub": [8, 8, 0], "mul_sub": [16, 15, 0]}, "mean_chars": 34.9375}
+{"call": 191, "by_shape": {"add_mul": [8, 8, 0], "mul": [8, 8, 0], "mul_sub": [8, 4, 0], "add": [8, 8, 0]}, "mean_chars": 30.75}
+{"call": 192, "by_shape": {"sub": [8, 8, 0], "mul_sub": [16, 8, 0], "add": [8, 8, 0]}, "mean_chars": 32.09375}
+{"call": 193, "by_shape": {"sub": [8, 8, 0], "add": [8, 8, 0], "mul": [16, 16, 0]}, "mean_chars": 22.5}
+{"call": 194, "by_shape": {"mul": [8, 8, 0], "mul_sub": [16, 2, 0], "add": [8, 8, 0]}, "mean_chars": 33.25}
+{"call": 195, "by_shape": {"paren_mul": [16, 16, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 29.9375}
+{"call": 196, "by_shape": {"add": [8, 8, 0], "mul": [8, 8, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 26.25}
+{"call": 197, "by_shape": {"add_mul": [8, 8, 0], "add": [8, 8, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 28.34375}
+{"call": 198, "by_shape": {"mul": [8, 8, 0], "sub": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 25.5}
+{"call": 199, "by_shape": {"add": [8, 8, 0], "paren_mul": [16, 16, 0], "sub": [8, 8, 0]}, "mean_chars": 28.09375}
+{"call": 200, "by_shape": {"sub": [8, 8, 0], "add": [8, 8, 0], "add_mul": [8, 8, 0], "mul_sub": [8, 7, 0]}, "mean_chars": 30.5}
+{"call": 201, "by_shape": {"add": [8, 8, 0], "sub": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 22.75}
+{"call": 202, "by_shape": {"add_mul": [16, 13, 0], "mul_sub": [8, 0, 1], "sub": [8, 8, 0]}, "mean_chars": 34.125}
+{"call": 203, "by_shape": {"mul": [16, 16, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 29.84375}
+{"call": 204, "by_shape": {"add": [8, 8, 0], "paren_mul": [8, 8, 0], "sub": [16, 16, 0]}, "mean_chars": 24.5}
+{"call": 205, "by_shape": {"mul_sub": [8, 8, 0], "paren_mul": [8, 8, 0], "add": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 30.0}
+{"call": 206, "by_shape": {"add": [8, 8, 0], "mul": [8, 8, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 24.75}
+{"call": 207, "by_shape": {"add": [16, 16, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 25.5}
+{"call": 208, "by_shape": {"mul": [16, 16, 0], "sub": [16, 16, 0]}, "mean_chars": 22.0}
+{"call": 209, "by_shape": {"sub": [16, 16, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 25.75}
+{"call": 210, "by_shape": {"mul": [8, 8, 0], "add": [8, 8, 0], "mul_sub": [8, 1, 1], "add_mul": [8, 8, 0]}, "mean_chars": 35.875}
+{"call": 211, "by_shape": {"mul": [16, 16, 0], "sub": [16, 16, 0]}, "mean_chars": 22.5}
+{"call": 212, "by_shape": {"mul": [16, 16, 0], "add": [8, 8, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 27.75}
+{"call": 213, "by_shape": {"mul_sub": [8, 0, 0], "add_mul": [16, 16, 0], "sub": [8, 8, 0]}, "mean_chars": 34.25}
+{"call": 214, "by_shape": {"mul_sub": [8, 3, 0], "add_mul": [8, 8, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 33.96875}
+{"call": 215, "by_shape": {"sub": [16, 16, 0], "paren_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 25.59375}
+{"call": 216, "by_shape": {"mul_sub": [8, 8, 0], "mul": [8, 8, 0], "add_mul": [16, 16, 0]}, "mean_chars": 33.5}
+{"call": 217, "by_shape": {"sub": [8, 8, 0], "mul_sub": [8, 6, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 27.0}
+{"call": 218, "by_shape": {"mul": [8, 8, 0], "add": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 25.5}
+{"call": 219, "by_shape": {"mul": [8, 8, 0], "add_mul": [16, 16, 0], "sub": [8, 8, 0]}, "mean_chars": 28.75}
+{"call": 220, "by_shape": {"mul": [16, 16, 0], "add_mul": [8, 8, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 31.375}
+{"call": 221, "by_shape": {"add": [8, 8, 0], "add_mul": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 32.75}
+{"call": 222, "by_shape": {"mul_sub": [8, 8, 0], "mul": [8, 8, 0], "paren_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 31.09375}
+{"call": 223, "by_shape": {"add": [16, 16, 0], "add_mul": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 29.25}
+{"call": 224, "by_shape": {"sub": [8, 8, 0], "add_mul": [16, 16, 0], "add": [8, 8, 0]}, "mean_chars": 28.25}
+{"call": 225, "by_shape": {"mul_sub": [8, 8, 0], "add": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 27.0}
+{"call": 226, "by_shape": {"sub": [8, 8, 0], "mul": [24, 24, 0]}, "mean_chars": 22.75}
+{"call": 227, "by_shape": {"add_mul": [8, 8, 0], "sub": [16, 16, 0], "add": [8, 8, 0]}, "mean_chars": 25.75}
+{"call": 228, "by_shape": {"add_mul": [8, 8, 0], "paren_mul": [8, 8, 0], "add": [16, 16, 0]}, "mean_chars": 29.5}
+{"call": 229, "by_shape": {"sub": [8, 8, 0], "mul": [8, 8, 0], "mul_sub": [8, 7, 0], "add": [8, 8, 0]}, "mean_chars": 27.3125}
+{"call": 230, "by_shape": {"paren_mul": [16, 15, 0], "add": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 28.125}
+{"call": 231, "by_shape": {"add_mul": [8, 8, 0], "add": [8, 8, 0], "sub": [16, 16, 0]}, "mean_chars": 24.75}
+{"call": 232, "by_shape": {"sub": [8, 8, 0], "paren_mul": [16, 16, 0], "mul_sub": [8, 4, 0]}, "mean_chars": 33.84375}
+{"call": 233, "by_shape": {"mul": [8, 8, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 29.0}
+{"call": 234, "by_shape": {"sub": [8, 8, 0], "mul": [16, 15, 1], "paren_mul": [8, 8, 0]}, "mean_chars": 43.75}
+{"call": 235, "by_shape": {"mul": [8, 8, 0], "sub": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 23.75}
+{"call": 236, "by_shape": {"mul": [8, 8, 0], "add_mul": [8, 8, 0], "mul_sub": [8, 2, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 32.5}
+{"call": 237, "by_shape": {"paren_mul": [8, 8, 0], "mul": [8, 8, 0], "sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 26.25}
+{"call": 238, "by_shape": {"sub": [8, 8, 0], "mul": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 24.0}
+{"call": 239, "by_shape": {"mul_sub": [8, 0, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 31.25}
+{"call": 240, "by_shape": {"sub": [8, 8, 0], "mul": [8, 8, 0], "mul_sub": [8, 0, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 30.0}
+{"call": 241, "by_shape": {"add": [16, 16, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 26.0}
+{"call": 242, "by_shape": {"paren_mul": [16, 16, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 32.4375}
+{"call": 243, "by_shape": {"mul_sub": [8, 0, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 31.0}
+{"call": 244, "by_shape": {"paren_mul": [8, 8, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 28.5}
+{"call": 245, "by_shape": {"add_mul": [8, 8, 0], "sub": [8, 8, 0], "mul": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 29.59375}
+{"call": 246, "by_shape": {"add": [8, 8, 0], "mul_sub": [8, 8, 0], "mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 27.0}
+{"call": 247, "by_shape": {"mul_sub": [16, 16, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 34.0}
+{"call": 248, "by_shape": {"add_mul": [8, 8, 0], "add": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 29.34375}
+{"call": 249, "by_shape": {"sub": [16, 16, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 22.25}
+{"call": 250, "by_shape": {"mul_sub": [16, 16, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 35.75}
+{"call": 251, "by_shape": {"mul_sub": [24, 24, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 39.34375}
+{"call": 252, "by_shape": {"paren_mul": [8, 8, 0], "add": [8, 8, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 28.75}
+{"call": 253, "by_shape": {"add_mul": [8, 8, 0], "add": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 26.5}
+{"call": 254, "by_shape": {"add": [8, 8, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 27.625}
+{"call": 255, "by_shape": {"mul_sub": [16, 8, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 34.5}
+{"call": 256, "by_shape": {"mul": [16, 16, 0], "sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 25.75}
+{"call": 257, "by_shape": {"mul": [8, 8, 0], "sub": [16, 16, 0], "mul_sub": [8, 4, 1]}, "mean_chars": 31.5}
+{"call": 258, "by_shape": {"add_mul": [8, 8, 0], "sub": [8, 8, 0], "mul_sub": [8, 0, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 34.1875}
+{"call": 259, "by_shape": {"mul_sub": [8, 4, 0], "paren_mul": [8, 8, 0], "add": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 34.6875}
+{"call": 260, "by_shape": {"mul": [8, 8, 0], "mul_sub": [16, 8, 0], "add": [8, 8, 0]}, "mean_chars": 32.25}
+{"call": 261, "by_shape": {"sub": [16, 16, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 25.0}
+{"call": 262, "by_shape": {"mul": [8, 8, 0], "mul_sub": [8, 0, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 31.6875}
+{"call": 263, "by_shape": {"paren_mul": [8, 8, 0], "sub": [8, 8, 0], "mul": [16, 16, 0]}, "mean_chars": 25.375}
+{"call": 264, "by_shape": {"mul_sub": [8, 8, 0], "add": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 31.0}
+{"call": 265, "by_shape": {"add": [16, 16, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 25.59375}
+{"call": 266, "by_shape": {"paren_mul": [8, 8, 0], "sub": [8, 8, 0], "mul": [16, 12, 0]}, "mean_chars": 27.71875}
+{"call": 267, "by_shape": {"mul_sub": [16, 9, 0], "sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 31.5}
+{"call": 268, "by_shape": {"mul_sub": [16, 16, 0], "mul": [8, 5, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 35.5}
+{"call": 269, "by_shape": {"add": [8, 7, 1], "add_mul": [8, 8, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 29.53125}
+{"call": 270, "by_shape": {"mul_sub": [8, 7, 0], "paren_mul": [8, 8, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 30.375}
+{"call": 271, "by_shape": {"add_mul": [8, 8, 0], "mul": [8, 8, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 29.0}
+{"call": 272, "by_shape": {"mul_sub": [8, 2, 0], "paren_mul": [8, 8, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 34.9375}
+{"call": 273, "by_shape": {"paren_mul": [8, 8, 0], "mul": [8, 3, 0], "add": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 28.5}
+{"call": 274, "by_shape": {"add_mul": [16, 16, 0], "sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 29.0}
+{"call": 275, "by_shape": {"mul": [8, 8, 0], "sub": [8, 8, 0], "mul_sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 28.78125}
+{"call": 276, "by_shape": {"mul_sub": [16, 11, 0], "mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 32.75}
+{"call": 277, "by_shape": {"sub": [24, 24, 0], "mul": [8, 8, 0]}, "mean_chars": 21.25}
+{"call": 278, "by_shape": {"add": [8, 8, 0], "add_mul": [8, 8, 0], "mul_sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 34.28125}
+{"call": 279, "by_shape": {"sub": [16, 16, 0], "add_mul": [8, 8, 0], "mul_sub": [8, 7, 0]}, "mean_chars": 30.5625}
+{"call": 280, "by_shape": {"paren_mul": [8, 8, 0], "add_mul": [16, 16, 0], "mul_sub": [8, 3, 0]}, "mean_chars": 37.125}
+{"call": 281, "by_shape": {"mul": [8, 8, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 25.75}
+{"call": 282, "by_shape": {"paren_mul": [8, 8, 0], "mul": [16, 16, 0], "add": [8, 8, 0]}, "mean_chars": 26.6875}
+{"call": 283, "by_shape": {"mul_sub": [8, 2, 0], "add": [16, 16, 0], "sub": [8, 8, 0]}, "mean_chars": 27.75}
+{"call": 284, "by_shape": {"add_mul": [8, 8, 0], "sub": [8, 8, 0], "mul_sub": [8, 3, 0], "mul": [8, 8, 0]}, "mean_chars": 38.34375}
+{"call": 285, "by_shape": {"paren_mul": [8, 8, 0], "mul_sub": [16, 9, 0], "sub": [8, 8, 0]}, "mean_chars": 43.125}
+{"call": 286, "by_shape": {"sub": [8, 8, 0], "add_mul": [8, 8, 0], "paren_mul": [16, 16, 0]}, "mean_chars": 32.4375}
+{"call": 287, "by_shape": {"mul": [16, 15, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 25.75}
+{"call": 288, "by_shape": {"mul_sub": [8, 7, 0], "paren_mul": [8, 8, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 34.25}
+{"call": 289, "by_shape": {"add_mul": [8, 8, 0], "paren_mul": [8, 8, 0], "add": [16, 16, 0]}, "mean_chars": 29.34375}
+{"call": 290, "by_shape": {"mul": [16, 16, 0], "mul_sub": [8, 0, 0], "sub": [8, 8, 0]}, "mean_chars": 27.25}
+{"call": 291, "by_shape": {"add": [16, 16, 0], "mul_sub": [8, 1, 0], "sub": [8, 8, 0]}, "mean_chars": 27.84375}
+{"call": 292, "by_shape": {"mul_sub": [8, 5, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 34.375}
+{"call": 293, "by_shape": {"paren_mul": [8, 8, 0], "sub": [16, 16, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 29.34375}
+{"call": 294, "by_shape": {"add_mul": [8, 8, 0], "mul": [8, 8, 0], "paren_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 29.59375}
+{"call": 295, "by_shape": {"add": [8, 8, 0], "sub": [8, 8, 0], "mul": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 25.125}
+{"call": 296, "by_shape": {"mul": [8, 8, 0], "mul_sub": [8, 0, 0], "paren_mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 33.75}
+{"call": 297, "by_shape": {"mul": [8, 8, 0], "sub": [8, 8, 0], "add_mul": [16, 16, 0]}, "mean_chars": 29.75}
+{"call": 298, "by_shape": {"sub": [8, 8, 0], "add_mul": [24, 24, 0]}, "mean_chars": 32.15625}
+{"call": 299, "by_shape": {"paren_mul": [8, 8, 0], "mul_sub": [8, 0, 0], "add_mul": [16, 16, 0]}, "mean_chars": 37.40625}
+{"call": 300, "by_shape": {"paren_mul": [8, 8, 0], "add": [8, 8, 0], "sub": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 24.75}
+{"call": 301, "by_shape": {"add": [8, 8, 0], "mul_sub": [8, 8, 0], "add_mul": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 34.59375}
+{"call": 302, "by_shape": {"paren_mul": [8, 8, 0], "add": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 25.0}
+{"call": 303, "by_shape": {"mul_sub": [16, 15, 0], "mul": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 35.625}
+{"call": 304, "by_shape": {"add": [8, 8, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 30.5}
+{"call": 305, "by_shape": {"add": [8, 8, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 4, 0], "add_mul": [8, 8, 0]}, "mean_chars": 34.6875}
+{"call": 306, "by_shape": {"mul_sub": [24, 16, 0], "sub": [8, 8, 0]}, "mean_chars": 36.75}
+{"call": 307, "by_shape": {"add": [16, 16, 0], "sub": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 21.84375}
+{"call": 308, "by_shape": {"paren_mul": [16, 16, 0], "mul_sub": [8, 2, 0], "sub": [8, 8, 0]}, "mean_chars": 34.40625}
+{"call": 309, "by_shape": {"mul_sub": [8, 2, 0], "add": [8, 8, 0], "mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 27.5}
+{"call": 310, "by_shape": {"add_mul": [24, 23, 0], "sub": [8, 8, 0]}, "mean_chars": 32.75}
+{"call": 311, "by_shape": {"add_mul": [8, 8, 0], "mul": [24, 24, 0]}, "mean_chars": 25.75}
+{"call": 312, "by_shape": {"add_mul": [8, 7, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 0, 0], "sub": [8, 8, 0]}, "mean_chars": 34.3125}
+{"call": 313, "by_shape": {"add": [8, 8, 0], "add_mul": [8, 8, 0], "mul": [8, 8, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 30.75}
+{"call": 314, "by_shape": {"add_mul": [16, 16, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 32.1875}
+{"call": 315, "by_shape": {"add_mul": [24, 24, 0], "add": [8, 8, 0]}, "mean_chars": 32.25}
+{"call": 316, "by_shape": {"mul_sub": [8, 8, 0], "add": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 30.5}
+{"call": 317, "by_shape": {"mul": [16, 16, 0], "add": [16, 16, 0]}, "mean_chars": 22.5}
+{"call": 318, "by_shape": {"add_mul": [8, 8, 0], "mul_sub": [16, 16, 0], "add": [8, 8, 0]}, "mean_chars": 36.25}
+{"call": 319, "by_shape": {"paren_mul": [8, 8, 0], "sub": [16, 16, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 28.28125}
+{"call": 320, "by_shape": {"paren_mul": [16, 16, 0], "mul_sub": [16, 3, 0]}, "mean_chars": 39.78125}
+{"call": 321, "by_shape": {"add": [16, 16, 0], "sub": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 22.75}
+{"call": 322, "by_shape": {"mul": [16, 16, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 26.46875}
+{"call": 323, "by_shape": {"sub": [16, 16, 0], "paren_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 25.03125}
+{"call": 324, "by_shape": {"add_mul": [8, 8, 0], "mul_sub": [8, 7, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 34.4375}
+{"call": 325, "by_shape": {"add": [16, 16, 0], "paren_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 25.625}
+{"call": 326, "by_shape": {"mul": [16, 16, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 26.25}
+{"call": 327, "by_shape": {"add_mul": [8, 8, 0], "mul": [8, 8, 0], "mul_sub": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 29.75}
+{"call": 328, "by_shape": {"add": [24, 24, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 26.1875}
+{"call": 329, "by_shape": {"mul": [24, 24, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 28.0}
+{"call": 330, "by_shape": {"add_mul": [8, 8, 0], "mul": [8, 8, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 34.53125}
+{"call": 331, "by_shape": {"add": [8, 8, 0], "paren_mul": [16, 16, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 34.3125}
+{"call": 332, "by_shape": {"mul": [8, 8, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 31.09375}
+{"call": 333, "by_shape": {"add_mul": [8, 8, 0], "mul_sub": [8, 8, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 31.25}
+{"call": 334, "by_shape": {"mul_sub": [8, 5, 0], "mul": [24, 24, 0]}, "mean_chars": 27.1875}
+{"call": 335, "by_shape": {"mul": [8, 8, 0], "mul_sub": [16, 9, 0], "add": [8, 8, 0]}, "mean_chars": 32.84375}
+{"call": 336, "by_shape": {"mul": [16, 16, 0], "mul_sub": [8, 6, 0], "add": [8, 8, 0]}, "mean_chars": 28.25}
+{"call": 337, "by_shape": {"sub": [8, 8, 0], "add_mul": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 28.25}
+{"call": 338, "by_shape": {"add_mul": [8, 8, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 33.34375}
+{"call": 339, "by_shape": {"mul_sub": [8, 8, 0], "add": [8, 8, 0], "add_mul": [16, 16, 0]}, "mean_chars": 33.0}
+{"call": 340, "by_shape": {"sub": [8, 8, 0], "add": [24, 24, 0]}, "mean_chars": 23.0}
+{"call": 341, "by_shape": {"mul_sub": [16, 1, 0], "paren_mul": [16, 16, 0]}, "mean_chars": 39.5625}
+{"call": 342, "by_shape": {"sub": [8, 8, 0], "mul_sub": [8, 0, 0], "add": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 28.0}
+{"call": 343, "by_shape": {"mul_sub": [16, 3, 0], "add_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 36.5}
+{"call": 344, "by_shape": {"sub": [8, 8, 0], "mul_sub": [16, 7, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 37.5}
+{"call": 345, "by_shape": {"sub": [16, 16, 0], "add": [8, 8, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 27.34375}
+{"call": 346, "by_shape": {"add_mul": [24, 24, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 36.75}
+{"call": 347, "by_shape": {"sub": [8, 8, 0], "paren_mul": [16, 16, 0], "mul_sub": [8, 0, 1]}, "mean_chars": 34.84375}
+{"call": 348, "by_shape": {"mul_sub": [8, 8, 0], "sub": [8, 8, 0], "add_mul": [16, 16, 0]}, "mean_chars": 34.25}
+{"call": 349, "by_shape": {"add": [8, 8, 0], "paren_mul": [8, 8, 0], "mul": [8, 8, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 30.59375}
+{"call": 350, "by_shape": {"mul_sub": [16, 15, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 42.875}
+{"call": 351, "by_shape": {"sub": [24, 24, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 27.25}
+{"call": 352, "by_shape": {"mul_sub": [16, 3, 0], "add_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 39.1875}
+{"call": 353, "by_shape": {"sub": [24, 24, 0], "paren_mul": [8, 7, 0]}, "mean_chars": 25.46875}
+{"call": 354, "by_shape": {"paren_mul": [8, 8, 0], "sub": [8, 8, 0], "add": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 29.21875}
+{"call": 355, "by_shape": {"mul": [16, 13, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 26.0}
+{"call": 356, "by_shape": {"paren_mul": [16, 16, 0], "mul_sub": [8, 0, 0], "sub": [8, 8, 0]}, "mean_chars": 33.0}
+{"call": 357, "by_shape": {"paren_mul": [16, 16, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 30.21875}
+{"call": 358, "by_shape": {"mul": [16, 16, 0], "mul_sub": [16, 16, 0]}, "mean_chars": 33.0}
+{"call": 359, "by_shape": {"add_mul": [8, 8, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0], "mul": [8, 3, 1]}, "mean_chars": 34.71875}
+{"call": 360, "by_shape": {"add": [8, 8, 0], "add_mul": [8, 8, 0], "mul": [16, 16, 0]}, "mean_chars": 26.75}
+{"call": 361, "by_shape": {"paren_mul": [8, 8, 0], "mul": [16, 16, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 30.5625}
+{"call": 362, "by_shape": {"sub": [8, 8, 0], "add_mul": [24, 24, 0]}, "mean_chars": 32.75}
+{"call": 363, "by_shape": {"sub": [8, 8, 0], "add": [8, 8, 0], "mul": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 25.84375}
+{"call": 364, "by_shape": {"add": [16, 16, 0], "mul_sub": [8, 0, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 31.34375}
+{"call": 365, "by_shape": {"paren_mul": [8, 8, 0], "add": [8, 8, 0], "add_mul": [16, 16, 0]}, "mean_chars": 33.1875}
+{"call": 366, "by_shape": {"add": [16, 16, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 26.78125}
+{"call": 367, "by_shape": {"add_mul": [24, 24, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 37.5}
+{"call": 368, "by_shape": {"paren_mul": [8, 8, 0], "mul": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 28.75}
+{"call": 369, "by_shape": {"add": [8, 8, 0], "mul_sub": [16, 15, 0], "add_mul": [8, 8, 0]}, "mean_chars": 39.625}
+{"call": 370, "by_shape": {"add": [16, 16, 0], "paren_mul": [16, 16, 0]}, "mean_chars": 29.46875}
+{"call": 371, "by_shape": {"mul": [8, 8, 0], "paren_mul": [8, 8, 0], "sub": [8, 8, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 30.875}
+{"call": 372, "by_shape": {"sub": [8, 8, 0], "paren_mul": [8, 8, 0], "add": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 29.125}
+{"call": 373, "by_shape": {"mul_sub": [8, 0, 0], "sub": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 30.9375}
+{"call": 374, "by_shape": {"mul": [24, 24, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 25.625}
+{"call": 375, "by_shape": {"paren_mul": [8, 8, 0], "sub": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 25.65625}
+{"call": 376, "by_shape": {"sub": [8, 8, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 31.0}
+{"call": 377, "by_shape": {"sub": [8, 8, 0], "add": [8, 8, 0], "mul_sub": [8, 0, 0], "mul": [8, 8, 0]}, "mean_chars": 27.625}
+{"call": 378, "by_shape": {"mul_sub": [8, 8, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 30.25}
+{"call": 379, "by_shape": {"mul": [16, 16, 0], "add_mul": [16, 16, 0]}, "mean_chars": 29.0}
+{"call": 380, "by_shape": {"mul_sub": [24, 20, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 43.96875}
+{"call": 381, "by_shape": {"add": [8, 8, 0], "sub": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 22.75}
+{"call": 382, "by_shape": {"add": [16, 16, 0], "paren_mul": [8, 8, 0], "add_mul": [8, 7, 0]}, "mean_chars": 29.375}
+{"call": 383, "by_shape": {"mul": [8, 8, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 29.28125}
+{"call": 384, "by_shape": {"mul": [8, 8, 0], "sub": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 25.25}
+{"call": 385, "by_shape": {"paren_mul": [8, 8, 0], "add": [8, 8, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 29.53125}
+{"call": 386, "by_shape": {"add_mul": [16, 16, 0], "paren_mul": [16, 16, 0]}, "mean_chars": 35.375}
+{"call": 387, "by_shape": {"sub": [16, 16, 0], "paren_mul": [8, 8, 0], "mul_sub": [8, 1, 0]}, "mean_chars": 30.53125}
+{"call": 388, "by_shape": {"paren_mul": [24, 24, 0], "add_mul": [8, 8, 0]}, "mean_chars": 34.875}
+{"call": 389, "by_shape": {"add_mul": [8, 8, 0], "mul_sub": [16, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 34.78125}
+{"call": 390, "by_shape": {"mul_sub": [8, 4, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 30.75}
+{"call": 391, "by_shape": {"add": [8, 8, 0], "sub": [16, 16, 0], "mul_sub": [8, 2, 0]}, "mean_chars": 27.3125}
+{"call": 392, "by_shape": {"mul_sub": [8, 8, 0], "sub": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 30.4375}
+{"call": 393, "by_shape": {"sub": [16, 16, 0], "add_mul": [16, 16, 0]}, "mean_chars": 28.25}
+{"call": 394, "by_shape": {"add_mul": [8, 8, 0], "paren_mul": [16, 16, 0], "add": [8, 8, 0]}, "mean_chars": 32.75}
+{"call": 395, "by_shape": {"add": [8, 8, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0], "mul_sub": [8, 0, 0]}, "mean_chars": 30.75}
+{"call": 396, "by_shape": {"add_mul": [8, 8, 0], "add": [8, 8, 0], "mul_sub": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 31.25}
+{"call": 397, "by_shape": {"paren_mul": [8, 8, 0], "add": [24, 24, 0]}, "mean_chars": 26.6875}
+{"call": 398, "by_shape": {"add": [8, 8, 0], "sub": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 26.25}
+{"call": 399, "by_shape": {"mul_sub": [16, 6, 0], "mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 31.875}
+{"call": 400, "by_shape": {"add": [16, 16, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 26.5}
+{"call": 401, "by_shape": {"sub": [16, 16, 0], "add": [8, 8, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 27.75}
+{"call": 402, "by_shape": {"sub": [16, 16, 0], "mul_sub": [8, 1, 0], "add_mul": [8, 8, 0]}, "mean_chars": 30.4375}
+{"call": 403, "by_shape": {"paren_mul": [8, 8, 0], "add_mul": [8, 8, 0], "mul": [16, 16, 0]}, "mean_chars": 29.25}
+{"call": 404, "by_shape": {"mul_sub": [8, 8, 0], "mul": [16, 16, 0], "sub": [8, 8, 0]}, "mean_chars": 26.25}
+{"call": 405, "by_shape": {"mul_sub": [8, 6, 0], "add_mul": [8, 8, 0], "sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 31.0}
+{"call": 406, "by_shape": {"paren_mul": [8, 8, 0], "add_mul": [8, 8, 0], "mul": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 28.34375}
+{"call": 407, "by_shape": {"sub": [16, 16, 0], "mul_sub": [8, 1, 0], "add": [8, 8, 0]}, "mean_chars": 28.125}
+{"call": 408, "by_shape": {"mul": [8, 8, 0], "sub": [8, 8, 0], "add": [8, 8, 0], "mul_sub": [8, 7, 0]}, "mean_chars": 27.5}
+{"call": 409, "by_shape": {"add_mul": [8, 8, 0], "mul": [8, 8, 0], "mul_sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 29.75}
+{"call": 410, "by_shape": {"mul_sub": [8, 7, 0], "add": [16, 16, 0], "add_mul": [8, 8, 0]}, "mean_chars": 31.0}
+{"call": 411, "by_shape": {"sub": [8, 8, 0], "add_mul": [8, 8, 0], "add": [8, 8, 0], "mul_sub": [8, 8, 0]}, "mean_chars": 30.5}
+{"call": 412, "by_shape": {"add_mul": [8, 6, 0], "mul": [8, 8, 0], "sub": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 25.625}
+{"call": 413, "by_shape": {"paren_mul": [16, 16, 0], "sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 32.4375}
+{"call": 414, "by_shape": {"sub": [24, 24, 0], "mul": [8, 8, 0]}, "mean_chars": 21.75}
+{"call": 415, "by_shape": {"paren_mul": [8, 8, 0], "add": [16, 16, 0], "sub": [8, 8, 0]}, "mean_chars": 24.78125}
+{"call": 416, "by_shape": {"add": [8, 8, 0], "mul": [24, 24, 0]}, "mean_chars": 22.75}
+{"call": 417, "by_shape": {"add_mul": [8, 8, 0], "sub": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 28.0}
+{"call": 418, "by_shape": {"mul": [8, 8, 0], "mul_sub": [8, 3, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 30.25}
+{"call": 419, "by_shape": {"mul": [8, 8, 0], "mul_sub": [8, 2, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 32.5}
+{"call": 420, "by_shape": {"sub": [8, 8, 0], "paren_mul": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 28.59375}
+{"call": 421, "by_shape": {"mul_sub": [24, 11, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 44.09375}
+{"call": 422, "by_shape": {"mul_sub": [8, 2, 0], "mul": [8, 8, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 30.1875}
+{"call": 423, "by_shape": {"mul": [8, 1, 0], "sub": [8, 8, 0], "mul_sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 30.59375}
+{"call": 424, "by_shape": {"mul_sub": [16, 10, 0], "paren_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 36.53125}
+{"call": 425, "by_shape": {"add": [8, 8, 0], "mul_sub": [16, 14, 0], "add_mul": [8, 8, 0]}, "mean_chars": 35.25}
+{"call": 426, "by_shape": {"add": [16, 16, 0], "add_mul": [8, 8, 0], "mul_sub": [8, 6, 0]}, "mean_chars": 31.5}
+{"call": 427, "by_shape": {"mul_sub": [24, 7, 0], "mul": [8, 8, 0]}, "mean_chars": 36.4375}
+{"call": 428, "by_shape": {"sub": [24, 24, 0], "add_mul": [8, 8, 0]}, "mean_chars": 24.75}
+{"call": 429, "by_shape": {"add": [16, 16, 0], "paren_mul": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 25.375}
+{"call": 430, "by_shape": {"add_mul": [8, 8, 0], "mul_sub": [24, 7, 0]}, "mean_chars": 40.75}
+{"call": 431, "by_shape": {"sub": [8, 8, 0], "add_mul": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 29.65625}
+{"call": 432, "by_shape": {"mul": [16, 16, 0], "mul_sub": [8, 8, 0], "sub": [8, 8, 0]}, "mean_chars": 27.25}
+{"call": 433, "by_shape": {"add_mul": [8, 8, 0], "add": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 26.5}
+{"call": 434, "by_shape": {"mul_sub": [16, 5, 0], "add": [8, 8, 0], "mul": [8, 8, 0]}, "mean_chars": 33.25}
+{"call": 435, "by_shape": {"mul": [8, 8, 0], "add_mul": [8, 8, 0], "mul_sub": [16, 16, 0]}, "mean_chars": 35.0}
+{"call": 436, "by_shape": {"mul": [8, 8, 0], "mul_sub": [8, 8, 0], "add": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 30.375}
+{"call": 437, "by_shape": {"add_mul": [8, 8, 0], "add": [8, 7, 0], "mul": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 29.375}
+{"call": 438, "by_shape": {"paren_mul": [8, 8, 0], "add": [16, 16, 0], "sub": [8, 8, 0]}, "mean_chars": 26.6875}
+{"call": 439, "by_shape": {"sub": [8, 8, 0], "paren_mul": [8, 8, 0], "mul": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 28.78125}
+{"call": 440, "by_shape": {"paren_mul": [24, 24, 0], "add_mul": [8, 8, 0]}, "mean_chars": 35.3125}
+{"call": 441, "by_shape": {"add_mul": [16, 16, 0], "add": [16, 16, 0]}, "mean_chars": 29.0}
+{"call": 442, "by_shape": {"mul_sub": [8, 2, 0], "sub": [16, 16, 0], "add": [8, 8, 0]}, "mean_chars": 27.25}
+{"call": 443, "by_shape": {"add_mul": [24, 24, 0], "add": [8, 8, 0]}, "mean_chars": 33.25}
+{"call": 444, "by_shape": {"paren_mul": [8, 8, 0], "mul": [8, 8, 0], "sub": [8, 8, 0], "add_mul": [8, 8, 0]}, "mean_chars": 29.5}
+{"call": 445, "by_shape": {"paren_mul": [8, 8, 0], "mul": [8, 8, 0], "add": [16, 16, 0]}, "mean_chars": 26.21875}
+{"call": 446, "by_shape": {"mul_sub": [8, 2, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0], "add": [8, 8, 0]}, "mean_chars": 31.25}
+{"call": 447, "by_shape": {"mul": [8, 8, 0], "sub": [16, 16, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 24.25}
+{"call": 448, "by_shape": {"mul": [8, 8, 0], "mul_sub": [16, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 34.75}
+{"call": 449, "by_shape": {"add_mul": [8, 8, 0], "paren_mul": [16, 16, 0], "mul": [8, 8, 0]}, "mean_chars": 32.375}
+{"call": 450, "by_shape": {"add_mul": [8, 8, 0], "mul_sub": [8, 8, 0], "sub": [8, 8, 0], "paren_mul": [8, 8, 0]}, "mean_chars": 33.28125}

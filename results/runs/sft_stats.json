@@ -1,0 +1,25 @@
+{
+  "stage": "sft",
+  "trainable_parameters": 955392,
+  "seconds": 125.89918940899997,
+  "examples": 1800,
+  "peak_allocated_gib": 12.99396800994873,
+  "gpu": "NVIDIA L4",
+  "args": {
+    "data": "data/train.csv",
+    "output": "runs/sft",
+    "prompt": "steps",
+    "source": "synthetic",
+    "probe": null,
+    "max_per_q": 1,
+    "targets": "all",
+    "rank": 4,
+    "alpha": null,
+    "mlp_rank": 1,
+    "epochs": 2.0,
+    "batch": 16,
+    "lr": 0.0002,
+    "limit": 0,
+    "seed": 42
+  }
+}
