@@ -1,0 +1,300 @@
+{"id": "validation_0000", "shape": "sub", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 28", "FINAL: 28", "FINAL: 28", "FINAL: 28", "FINAL: 28", "FINAL: 28", "FINAL: 28", "FINAL: 28", "FINAL: 28", "FINAL: 28"]}
+{"id": "validation_0001", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5625, "correct": ["FINAL: 153", "FINAL: 153", "FINAL: 153", "FINAL: 153", "FINAL: 153", "FINAL: 153", "17 * 9 = 153\n\nFINAL: 153", "Final: 153", "FINAL: 153"]}
+{"id": "validation_0002", "shape": "sub", "difficulty": "easy", "pass_rate": 0.25, "correct": ["FINAL: 1", "FINAL: 1", "FINAL: 1", "FINAL: 1"]}
+{"id": "validation_0003", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0004", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0005", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 120", "FINAL: 120", "FINAL: 120", "The expression 31 + 89 simplifies to 120.\nIn standard order of operations (PEMDAS/BODMAS), exponentiation should be done before addition:\nFINAL: 120", "FINAL: 120", "FINAL: 120", "FINAL: 120", "FINAL: 120", "FINAL: 120"]}
+{"id": "validation_0006", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0007", "shape": "add", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 72", "FINAL: 72", "FINAL: 72", "FINAL: 72", "FINAL: 72", "FINAL: 72", "FINAL: 72", "FINAL: 72", "FINAL: 72", "FINAL: 72"]}
+{"id": "validation_0008", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 67", "FINAL: 67", "FINAL: 67", "FINAL: 67", "FINAL: 67", "FINAL: 67", "FINAL: 67", "FINAL: 67", "FINAL: 67"]}
+{"id": "validation_0009", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0010", "shape": "mul", "difficulty": "medium", "pass_rate": 0.0625, "correct": ["FINAL: 294"]}
+{"id": "validation_0011", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0012", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5625, "correct": ["FINAL: 72", "FINAL: 72", "FINAL: 72", "FINAL: 72", "FINAL: 72", "FINAL: 72", "FINAL: 72", "Final Step Calculation: FINAL:\n\nFINAL: 72", "FINAL: 72"]}
+{"id": "validation_0013", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0625, "correct": ["FINAL: 57"]}
+{"id": "validation_0014", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0015", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5625, "correct": ["FINAL: 90", "FINAL: 90", "Let's calculate \\(45 \\times 2\\) using the standard order of operations:\n\n1. First, perform multiplication:\n\\[ 45 \\times 2 = 90 \\]\n\nFINAL: 90", "FINAL: 90", "FINAL: 90", "FINAL: 90", "FINAL: 90", "FINAL: 90", "FINAL: 90"]}
+{"id": "validation_0016", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5625, "correct": ["FINAL: 120", "FINAL: 120", "FINAL: 120", "FINAL: 120", "FINAL: 120", "Final Answer:\nFINAL: 120", "FINAL: 120", "FINAL: 120", "FINAL: 120"]}
+{"id": "validation_0017", "shape": "add", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 129", "FINAL: 129", "FINAL: 129", "FINAL: 129", "FINAL: 129", "FINAL: 129", "FINAL: 129", "FINAL: 129"]}
+{"id": "validation_0018", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.125, "correct": ["FINAL: 90", "FINAL: 90"]}
+{"id": "validation_0019", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0625, "correct": ["FINAL: 91"]}
+{"id": "validation_0020", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0021", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0022", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 179", "FINAL: 179", "FINAL: 179", "FINAL: 179", "FINAL: 179", "FINAL: 179", "FINAL: 179", "The number you've entered is 85 + 94 which equals 179.\n\nFINAL: 179", "FINAL: 179"]}
+{"id": "validation_0023", "shape": "sub", "difficulty": "easy", "pass_rate": 0.25, "correct": ["FINAL: 71", "FINAL: 71", "FINAL: 71", "LET FINAL: = (84 + 10) \u2797 (10 - 3)\nFINAL: 71"]}
+{"id": "validation_0024", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0025", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0026", "shape": "add", "difficulty": "easy", "pass_rate": 0.75, "correct": ["FINAL: 104", "FINAL: 104", "FINAL: 104", "FINAL: 104", "FINAL: 104", "FINAL: 104", "FINAL: 104", "FINAL: 104", "FINAL: 104", "FINAL: 104", "The solution to the calculation \\( 39 + 65 \\) is:\n\nFINAL: 104", "FINAL: 104"]}
+{"id": "validation_0027", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0028", "shape": "mul", "difficulty": "medium", "pass_rate": 0.25, "correct": ["FINAL: 276", "FINAL: 276", "FINAL: 276", "FINAL: 276"]}
+{"id": "validation_0029", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0030", "shape": "add", "difficulty": "easy", "pass_rate": 0.5, "correct": ["44 + 76 = 120\nFINAL: 120", "FINAL: 120", "FINAL: 120", "FINAL: 120", "FINAL: 120", "FINAL: 120", "FINAL: 120", "FINAL: 120"]}
+{"id": "validation_0031", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0625, "correct": ["The expression (36 - 15) * 8 evaluates to:\n(36 - 15) * 8 = 21 * 8 = 168.\n\nFINAL: 168"]}
+{"id": "validation_0032", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0033", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.5, "correct": ["FINAL: 0", "FINAL: 0", "FINAL: 0", "FINAL: 0", "FINAL: 0", "FINAL: 0", "FINAL: 0", "FINAL: 0"]}
+{"id": "validation_0034", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0035", "shape": "mul", "difficulty": "medium", "pass_rate": 0.625, "correct": ["FINAL: 64", "FINAL: 64", "FINAL: 64", "FINAL: 64", "To calculate \\(32 \\times 2\\), you simply multiply the numbers:\n\nFinal result:\nFINAL: 64", "FINAL: 64", "FINAL: 64", "The calculation 32 * 2 is straightforward:\n\n32 * 2 = 64\n\nFINAL: 64", "FINAL: 64", "FINAL: 64"]}
+{"id": "validation_0036", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8"]}
+{"id": "validation_0037", "shape": "mul", "difficulty": "medium", "pass_rate": 0.0625, "correct": ["FINAL: 297"]}
+{"id": "validation_0038", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 166", "FINAL: 166", "FINAL: 166", "FINAL: 166", "FINAL: 166", "FINAL: 166", "FINAL: 166", "FINAL: 166", "FINAL: 166"]}
+{"id": "validation_0039", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0040", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0041", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0042", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0043", "shape": "add", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 162", "FINAL: 162", "FINAL: 162", "FINAL: 162", "FINAL: 162", "FINAL: 162", "The result is:\nFINAL: 162", "FINAL: 162"]}
+{"id": "validation_0044", "shape": "mul", "difficulty": "medium", "pass_rate": 0.375, "correct": ["FINAL: 176", "FINAL: 176", "176\n\nFinal: 176", "FINAL: 176", "FINAL: 176", "FINAL: 176"]}
+{"id": "validation_0045", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0046", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0047", "shape": "mul", "difficulty": "medium", "pass_rate": 0.3125, "correct": ["Final answer:\nFINAL: 344", "FINAL: 344", "FINAL: 344", "FINAL: 344", "FINAL: 344"]}
+{"id": "validation_0048", "shape": "mul", "difficulty": "medium", "pass_rate": 0.6875, "correct": ["FINAL: 104", "To calculate \\( 13 \\times 8 \\) using standard order of operations (PEMDAS/BODMAS):\n\nThe standard way to multiply is:\n\\[ 13 \\times 8 = 104 \\]\n\nFINAL: 104", "FINAL: 104", "FINAL: 104", "FINAL: 104\n", "FINAL: 104", "FINAL: 104", "FINAL: 104", "FINAL: 104", "FINAL: 104", "FINAL: 104"]}
+{"id": "validation_0049", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0050", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0051", "shape": "add", "difficulty": "easy", "pass_rate": 0.4375, "correct": ["FINAL: 124", "FINAL: 124", "Final: 124", "FINAL: 124", "FINAL: 124", "FINAL: 124", "FINAL: 124"]}
+{"id": "validation_0052", "shape": "add", "difficulty": "easy", "pass_rate": 0.875, "correct": ["FINAL: 126", "57 + 69 = **126**  \nFINAL: 126", "FINAL: 126", "FINAL: 126", "FINAL: 126", "FINAL: 126", "FINAL: 126", "FINAL: 126", "FINAL: 126", "Final: 126", "FINAL: 126", "Final Answer:\n\nFINAL: 126", "FINAL: 126", "FINAL: 126"]}
+{"id": "validation_0053", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5, "correct": ["FINAL: 200", "FINAL: 200", "FINAL: 200", "FINAL: 200", "FINAL: 200", "Final Answer:\nFINAL: 200", "FINAL: 200", "The calculation is as follows:\n1. Multiply 40 and 5.\nFINAL: 200"]}
+{"id": "validation_0054", "shape": "mul", "difficulty": "medium", "pass_rate": 0.25, "correct": ["FINAL: 52", "FINAL: 52", "FINAL: 52", "To calculate \\( 26 \\times 2 \\) using standard order of operations:\n\n1. Perform multiplication first:\n   \\[\n   26 \\times 2 = 52\n   \\]\n\nFINAL: 52"]}
+{"id": "validation_0055", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0056", "shape": "sub", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 44", "FINAL: 44", "FINAL: 44", "FINAL: 44", "FINAL: 44", "FINAL: 44", "FINAL: 44", "FINAL: 44", "FINAL: 44", "FINAL: 44"]}
+{"id": "validation_0057", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5625, "correct": ["FINAL: 196", "FINAL: 196", "FINAL: 196", "FINAL: 196", "The expression is already in the correct format with no calculations needed.\n\nFINAL: 196", "FINAL: 196", "Final: 196", "28 * 7 = 196\nFINAL: 196", "FINAL: 196"]}
+{"id": "validation_0058", "shape": "mul", "difficulty": "medium", "pass_rate": 0.375, "correct": ["To calculate \\(39 \\times 6\\) using standard order of operations:\n\n1. **multiplication first**:\n   - Start multiplying \\(39\\) by \\(6\\).\n\n\\[ 39 \\times 6 = 234 \\]\n\nFinal calculation: \n\nFINAL: 234", "FINAL: 234", "FINAL: 234", "39 * 6 = 234\n\nFINAL: 234", "FINAL: 234", "FINAL: 234"]}
+{"id": "validation_0059", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.1875, "correct": ["FINAL: 58", "FINAL: 58", "FINAL: 58"]}
+{"id": "validation_0060", "shape": "mul", "difficulty": "medium", "pass_rate": 0.1875, "correct": [" FINAL: 352", "FINAL: 352", "FINAL: 352"]}
+{"id": "validation_0061", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0062", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 136", "FINAL: 136", "FINAL: 136", "FINAL: 136", "FINAL: 136", "Final: 136", "37 + 99 = 136\n\nFINAL: 136", "FINAL: 136", "FINAL: 136"]}
+{"id": "validation_0063", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10"]}
+{"id": "validation_0064", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0065", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0066", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0067", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0068", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0069", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0070", "shape": "sub", "difficulty": "easy", "pass_rate": 0.6875, "correct": ["FINAL: 27", "Final: 27", "FINAL: 27", "FINAL: 27", "FINAL: 27", "FINAL: 27", "FINAL: 27", "FINAL: 27", "FINAL: 27", "FINAL: 27", "FINAL: 27"]}
+{"id": "validation_0071", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0072", "shape": "mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0073", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.125, "correct": ["FINAL: 153", "FINAL: 153"]}
+{"id": "validation_0074", "shape": "sub", "difficulty": "easy", "pass_rate": 0.6875, "correct": ["FINAL: 22", "FINAL: 22", "FINAL: 22", "FINAL: 22", "FINAL: 22", "FINAL: 22", "FINAL: 22", "FINAL: 22", "FIRST:\nFINAL: 22", "FINAL: 22", "FINAL: 22"]}
+{"id": "validation_0075", "shape": "mul", "difficulty": "medium", "pass_rate": 0.1875, "correct": ["FINAL: 147", "FINAL: 147", "FINAL: 147"]}
+{"id": "validation_0076", "shape": "sub", "difficulty": "easy", "pass_rate": 0.375, "correct": ["FINAL: 15", "FINAL: 15", "Final Answer:\nFINAL: 15", "FINAL: 15", "FINAL: 15", "FINAL: 15"]}
+{"id": "validation_0077", "shape": "sub", "difficulty": "easy", "pass_rate": 0.6875, "correct": ["FINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12", "First, calculate 62 minus 50:\n\nFINAL: 12", "FINAL: 12"]}
+{"id": "validation_0078", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0079", "shape": "add", "difficulty": "easy", "pass_rate": 0.8125, "correct": ["FINAL: 86", "FINAL: 86", "FINAL: 86", "FINAL: 86", "FINAL: 86", "FINAL: 86", "FINAL: 86", "FINAL: 86", "FINAL: 86", "FINAL: 86", "FINAL: 86", "FINAL: 86", "FINAL: 86"]}
+{"id": "validation_0080", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0081", "shape": "sub", "difficulty": "easy", "pass_rate": 0.75, "correct": ["FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2"]}
+{"id": "validation_0082", "shape": "sub", "difficulty": "easy", "pass_rate": 0.375, "correct": ["FINAL: 15", "FINAL: 15", "45 - 30 = 15\n  \nFINAL: 15", "FINAL: 15", "FINAL: 15", "FINAL: 15"]}
+{"id": "validation_0083", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0084", "shape": "add", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 133", "FINAL: 133", "FINAL: 133", "FINAL: 133", "FINAL: 133", "FINAL: 133", "FINAL: 133", "FINAL: 133", "FINAL: 133", "FINAL: 133"]}
+{"id": "validation_0085", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 84", "FINAL: 84", "FINAL: 84", "FINAL: 84", "FINAL: 84", "FINAL: 84", "FINAL: 84", "FINAL: 84", "FINAL: 84"]}
+{"id": "validation_0086", "shape": "add", "difficulty": "easy", "pass_rate": 0.4375, "correct": ["Final: 132", "FINAL: 132", "FINAL: 132", "FINAL: 132", "FINAL: 132", "Final Calculated Value:\nFINAL: 132", "FINAL: 132"]}
+{"id": "validation_0087", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 87", "The sum of 28 and 59 is:\n\nFINAL: 87", "FINAL: 87", "Final Result:\nFINAL: 87", "FINAL: 87", "FINAL: 87", "FINAL: 87", "Final: 87", "FINAL: 87"]}
+{"id": "validation_0088", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0089", "shape": "sub", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 57", "FINAL: 57", "FINAL: 57", "FINAL: 57", "FINAL: 57", "FINAL: 57", "FINAL: 57", "FINAL: 57", "FINAL: 57", "FINAL: 57"]}
+{"id": "validation_0090", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0091", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 4", "FINAL: 4", "FINAL: 4", "FINAL: 4", "FINAL: 4", "FINAL: 4", "FINAL: 4", "FINAL: 4"]}
+{"id": "validation_0092", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0093", "shape": "add", "difficulty": "easy", "pass_rate": 0.625, "correct": ["Final: 52", "FINAL: 52", "FINAL: 52", "FINAL: 52", "FINAL: 52", "FINAL: 52", "FINAL: 52", "FINAL: 52", "FINAL: 52", "FINAL: 52"]}
+{"id": "validation_0094", "shape": "add", "difficulty": "easy", "pass_rate": 0.4375, "correct": ["FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85"]}
+{"id": "validation_0095", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0096", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 152", "FINAL: 152", "FINAL: 152", "FINAL: 152", "FINAL: 152", "FINAL: 152", "FINAL: 152", "FINAL: 152", "Final: 152"]}
+{"id": "validation_0097", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0098", "shape": "add", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 79", "FINAL: 79", "Final: 79", "FINAL: 79", "FINAL: 79", "FINAL: 79", "FINAL: 79", "FINAL: 79"]}
+{"id": "validation_0099", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 181", "FINAL: 181", "FINAL:181", "FINAL: 181", "FINAL: 181", "FINAL: 181", "FINAL: 181", "FINAL: 181", "FINAL: 181"]}
+{"id": "validation_0100", "shape": "mul", "difficulty": "medium", "pass_rate": 0.375, "correct": ["FINAL: 180", "Final result:\nFINAL: 180", "Final: 180", "FINAL: 180", "Final result:\nFINAL: 180", "FINAL: 180"]}
+{"id": "validation_0101", "shape": "add", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 119", "FINAL: 119", "FINAL: 119", "FINAL: 119", "FINAL: 119", "FINAL: 119", "FINAL: 119", "FINAL: 119", "FINAL: 119", "FINAL: 119"]}
+{"id": "validation_0102", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0103", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0104", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0105", "shape": "mul", "difficulty": "medium", "pass_rate": 0.0625, "correct": ["FINAL: 711"]}
+{"id": "validation_0106", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0107", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0108", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0109", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0110", "shape": "sub", "difficulty": "easy", "pass_rate": 0.75, "correct": ["FINAL: 2", "FINAL: 2", "83 - 81 = 2\n\nFINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "FINAL: 2", "83 - 81 = 2\n\nFINAL: 2"]}
+{"id": "validation_0111", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0112", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0625, "correct": ["FINAL: 90"]}
+{"id": "validation_0113", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0114", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0115", "shape": "add", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 124", "FINAL: 124", "Final result is calculated as follows:\nFINAL: 124", "FINAL: 124", "FINAL: 124", "FINAL: 124", "FINAL: 124", "FINAL: 124"]}
+{"id": "validation_0116", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0625, "correct": ["FINAL: 78"]}
+{"id": "validation_0117", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0118", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0119", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0120", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0121", "shape": "add", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 75", "FINAL: 75", "FINAL: 75", "FINAL: 75", "FINAL: 75", "FINAL: 75", "FINAL: 75", "FINAL: 75", "FINAL: 75", "FINAL: 75"]}
+{"id": "validation_0122", "shape": "mul", "difficulty": "medium", "pass_rate": 0.625, "correct": ["FINAL: 304", "FINAL: 304", "FINAL: 304", "FINAL: 304", "FINAL: 304", "FINAL: 304", "FINAL: 304", "FINAL: 304", "FINAL: 304", "FINAL: 304"]}
+{"id": "validation_0123", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5, "correct": ["FINAL: 315", "FINAL: 315", "FINAL: 315", "FINAL: 315", "FINAL: 315", "FINAL: 315", "FINAL: 315", "FINAL: 315"]}
+{"id": "validation_0124", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0125", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 24", "FINAL: 24", "FINAL: 24", "FINAL: 24", "FINAL: 24", "FINAL: 24", "Final: 24", "FINAL: 24"]}
+{"id": "validation_0126", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0127", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0128", "shape": "sub", "difficulty": "easy", "pass_rate": 0.25, "correct": ["FINAL: 0", "FINAL: 0", "FINAL: 0", "FINAL: -0"]}
+{"id": "validation_0129", "shape": "add", "difficulty": "easy", "pass_rate": 0.25, "correct": ["FINAL: 120", "FINAL: 120", "Final: 120", "FINAL: 120"]}
+{"id": "validation_0130", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0131", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0132", "shape": "add", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 171", "FINAL: 171", "FINAL: 171", "FINAL: 171", "FINAL: 171", "FINAL: 171", "FINAL: 171", "FINAL: 171"]}
+{"id": "validation_0133", "shape": "mul", "difficulty": "medium", "pass_rate": 0.3125, "correct": ["FINAL: 198", "FINAL: 198", "To calculate \\(66 \\times 3\\) using the standard order of operations (PEMDAS/BODMAS):\n\nFinal Answer:\nFINAL: 198", "FINAL: 198", "66 * 3 = 198\n\nFINAL: 198"]}
+{"id": "validation_0134", "shape": "add", "difficulty": "easy", "pass_rate": 0.75, "correct": ["FINAL: 143", "FINAL: 143", "FINAL: 143", "FINAL: 143", "FINAL: 143", "FINAL: 143", "FINAL: 143", "FINAL: 143", "FINAL: 143", "FINAL: 143", "FINAL: 143", "FINAL: 143"]}
+{"id": "validation_0135", "shape": "mul", "difficulty": "medium", "pass_rate": 0.0625, "correct": ["FINAL: 657"]}
+{"id": "validation_0136", "shape": "mul", "difficulty": "medium", "pass_rate": 0.1875, "correct": ["FINAL: 266", "Final result after calculating 38 * 7 in standard order:\nFINAL: 266", "FINAL: 266"]}
+{"id": "validation_0137", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0138", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5, "correct": ["FINAL: 405", "FINAL: 405", "FINAL: 405", "FINAL: 405", "FINAL: 405", "FINAL: 405", "FINAL: 405", "FINAL: 405"]}
+{"id": "validation_0139", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0140", "shape": "sub", "difficulty": "easy", "pass_rate": 0.6875, "correct": ["FINAL: 39", "FINAL: 39", "FINAL: 39", "FINAL: 39", "FINAL: 39", "FINAL: 39", "FINAL: 39", "FINAL: 39", "FINAL: 39", "FINAL: 39", "FINAL: 39"]}
+{"id": "validation_0141", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0142", "shape": "mul", "difficulty": "medium", "pass_rate": 0.3125, "correct": ["FINAL: 354", "FINAL: 354", "FINAL: 354", "FINAL: 354", "To calculate 59 * 6 using the standard order of operations (PEMDAS/BODMAS), we follow these steps:\n\n1. Multiply: 59 \u00d7 6 = 354\n\nFinal Answer:\nFINAL: 354"]}
+{"id": "validation_0143", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0144", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0145", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.25, "correct": ["FINAL: 54", "FINAL: 54", "FINAL: 54", "FINAL: 54"]}
+{"id": "validation_0146", "shape": "mul", "difficulty": "medium", "pass_rate": 0.8125, "correct": ["FINAL: 720", "FINAL: 720", "FINAL: 720", "FINAL: 720", "FINAL: 720", "90 * 8 = 720\n\nFINAL: 720", "FINAL: 720", "FINAL: 720", "FINAL: 720", "Final: 720", "Final: 720", "FINAL: 720", "FINAL: 720"]}
+{"id": "validation_0147", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0148", "shape": "add", "difficulty": "easy", "pass_rate": 0.5, "correct": ["Final: 122", "FINAL: 122", "FINAL: 122", "Final: 122", "The final result of performing the addition is:\n\nFINAL: 122", "FINAL: 122", "FINAL: 122", "FIRST: (31 + 91) = 122\n\nFINAL: 122"]}
+{"id": "validation_0149", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0625, "correct": ["FINAL: 134"]}
+{"id": "validation_0150", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0151", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0152", "shape": "add", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144", "Final answer:\n\nFINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144"]}
+{"id": "validation_0153", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0154", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0155", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0156", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0157", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0158", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0159", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0160", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0161", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0162", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0163", "shape": "mul", "difficulty": "medium", "pass_rate": 0.6875, "correct": ["Final: 150", "FINAL: 150", "FINAL: 150", "FINAL: 150", "FINAL: 150", "FINAL: 150", "FINAL: 150", "FINAL: 150", "FINAL: 150", "FINAL: 150", "The calculation `25 * 6` using standard order of operations is straightforward:\nFINAL: 150"]}
+{"id": "validation_0164", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 44", "Final Answer:\n\nFINAL: 44", "FINAL: 44", "FINAL: 44", "After performing the subtraction operation:\n\nFINAL: 44", "FINAL: 44", "FINAL: 44", "FINAL: 44", "FINAL: 44"]}
+{"id": "validation_0165", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0166", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 128", "FINAL: 128", "FINAL: 128", "FINAL: 128", "FINAL: 128", "FINAL: 128", "FINAL: 128", "FINAL: 128", "FINAL: 128"]}
+{"id": "validation_0167", "shape": "mul", "difficulty": "medium", "pass_rate": 0.625, "correct": ["FINAL: 135", "FINAL: 135", "FINAL: 135", "FINAL: 135", "FINAL: 135", "FINAL: 135", "FINAL: 135", "FINAL: 135", "To calculate 45 * 3 using standard order of operations (PEMDAS/BODMAS), follow these steps:\n\nFinal Answer:\nFINAL: 135", "FINAL: 135"]}
+{"id": "validation_0168", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 55", "FINAL: 55", "FINAL: 55", "FINAL: 55", "FINAL: 55", "FINAL: 55", "FINAL: 55", "The calculation **87 - 32** equals **55**.\n\nFINAL: 55", "FINAL: 55"]}
+{"id": "validation_0169", "shape": "sub", "difficulty": "easy", "pass_rate": 0.75, "correct": ["FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47"]}
+{"id": "validation_0170", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0171", "shape": "add", "difficulty": "easy", "pass_rate": 0.8125, "correct": ["FINAL: 125", "FINAL: 125", "FINAL: 125", "### Final Answer:\nFINAL: 125", "FINAL: 125", "FINAL: 125", "58 + 67 = 125\n\nFINAL: 125", "FINAL: 125", "FINAL: 125", "FINAL: 125", "FINAL: 125", "FINAL: 125", "FINAL: 125"]}
+{"id": "validation_0172", "shape": "mul", "difficulty": "medium", "pass_rate": 0.125, "correct": ["FINAL: 238", "FINAL: 238"]}
+{"id": "validation_0173", "shape": "add", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 71", "FINAL: 71", "FINAL: 71", "FINAL: 71", "FINAL: 71", "FINAL: 71", "FINAL: 71", "FINAL: 71"]}
+{"id": "validation_0174", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0175", "shape": "mul", "difficulty": "medium", "pass_rate": 0.1875, "correct": ["FINAL: 637", "Let's calculate the multiplication \\( 91 \\times 7 \\) using standard order of operations.\n\nFinal Answer:\n\nFINAL: 637", "FINAL: 637"]}
+{"id": "validation_0176", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0177", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0178", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0179", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0180", "shape": "sub", "difficulty": "easy", "pass_rate": 0.75, "correct": ["FINAL: 45", "FINAL: 45", "FINAL: 45", "FINAL: 45", "FINAL: 45", "FINAL: 45", "FINAL: 45", "FINAL: 45", "FINAL: 45", "FINAL: 45", "Here is the calculation:\n\nFINAL: 45", "FINAL: 45"]}
+{"id": "validation_0181", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 24", "Final: 24", "FINAL: 24", "FINAL: 24", "FINAL: 24", "FINAL: 24", "FINAL: 24", "FINAL: 24", "FINAL: 24"]}
+{"id": "validation_0182", "shape": "sub", "difficulty": "easy", "pass_rate": 0.4375, "correct": ["Final result:\n\nFINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43"]}
+{"id": "validation_0183", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0184", "shape": "add", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 121", "FINAL: 121", "FINAL: 121", "FINAL: 121", "FINAL: 121", "Final result is calculated as:\nFINAL: 121", "FINAL: 121", "FINAL: 121", "FINAL: 121", "FINAL: 121"]}
+{"id": "validation_0185", "shape": "sub", "difficulty": "easy", "pass_rate": 0.6875, "correct": ["FINAL: 32", "FINAL: 32", "FINAL: 32", "FINAL: 32", "FINAL: 32", "FINAL: 32", "FINAL: 32", "FINAL: 32", "FINAL: 32", "Final answer:\n\nFINAL: 32", "FINAL: 32"]}
+{"id": "validation_0186", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0187", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0188", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0189", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 3", "FINAL: 3", "FINAL: 3", "FINAL: 3", "FINAL: 3", "FINAL: 3", "FINAL: 3", "FINAL: 3"]}
+{"id": "validation_0190", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5625, "correct": ["FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85", "The calculation is as follows:\n\n17 multiplied by 5 is \n\n17 * 5 = 85\n\nFINAL: 85"]}
+{"id": "validation_0191", "shape": "mul", "difficulty": "medium", "pass_rate": 0.4375, "correct": ["FINAL: 504", "FINAL: 504", "FINAL: 504", "FINAL: 504", "FINAL: 504", "FINAL: 504", "FINAL: 504"]}
+{"id": "validation_0192", "shape": "add", "difficulty": "easy", "pass_rate": 0.75, "correct": ["FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43", "FINAL: 43"]}
+{"id": "validation_0193", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0194", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0195", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0196", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.375, "correct": ["FINAL: 0", "FINAL: 0", "FINAL: 0", "Final: 0", "FINAL: 0", "FINAL: 0"]}
+{"id": "validation_0197", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0198", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0199", "shape": "mul", "difficulty": "medium", "pass_rate": 0.4375, "correct": ["FINAL: 111", "FINAL: 111", "The calculation 37 * 3 is straightforward:\nFINAL: 111", "FINAL: 111", "FINAL: 111", "FINAL: 111", "The final calculation is as follows:\n\nFINAL: 111"]}
+{"id": "validation_0200", "shape": "sub", "difficulty": "easy", "pass_rate": 0.8125, "correct": ["FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8"]}
+{"id": "validation_0201", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0625, "correct": ["The expression (51 - 50) * 7 simplifies to:\n\n(1) x 7 = 7\n\nFINAL: 7"]}
+{"id": "validation_0202", "shape": "mul", "difficulty": "medium", "pass_rate": 0.4375, "correct": ["FINAL: 56", "FINAL: 56", "FINAL: 56", "FINAL: 56", "FINAL: 56", "FINAL: 56", "FINAL: 56"]}
+{"id": "validation_0203", "shape": "sub", "difficulty": "easy", "pass_rate": 0.4375, "correct": ["Final Answer:\n\nFINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47"]}
+{"id": "validation_0204", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0205", "shape": "mul", "difficulty": "medium", "pass_rate": 0.3125, "correct": ["FINAL: 243", "FINAL: 243", "FINAL: 243", "Final: 243", "FINAL: 243"]}
+{"id": "validation_0206", "shape": "sub", "difficulty": "easy", "pass_rate": 0.8125, "correct": ["FINAL: 19", "FINAL: 19", "FINAL: 19", "FINAL: 19", "FINAL: 19", "FINAL: 19", "FINAL: 19", "FINAL: 19", "FINAL: 19", "FINAL: 19", "FINAL: 19", "FINAL: 19", "FINAL: 19"]}
+{"id": "validation_0207", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0208", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0209", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0210", "shape": "sub", "difficulty": "easy", "pass_rate": 0.125, "correct": ["FINAL: 20", "FINAL: 20"]}
+{"id": "validation_0211", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0212", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0213", "shape": "sub", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 30", "FINAL: 30", "FINAL: 30", "FINAL: 30", "FINAL: 30", "FINAL: 30", "FINAL: 30", "FINAL: 30", "FINAL: 30", "FINAL: 30"]}
+{"id": "validation_0214", "shape": "sub", "difficulty": "easy", "pass_rate": 0.125, "correct": ["FINAL: 5", "59 - 54 = 5\n\nFINAL: 5"]}
+{"id": "validation_0215", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0216", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0217", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0625, "correct": ["WORKING:\n(21 - 11) * 5 = 10 * 5 = 50\n\nFINAL: 50"]}
+{"id": "validation_0218", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0219", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0220", "shape": "sub", "difficulty": "easy", "pass_rate": 0.6875, "correct": ["FINAL: 14", "FINAL: 14", "FINAL: 14", "FINAL: 14", "FINAL: 14", "FINAL: 14", "FINAL: 14", "FINAL: 14", "FINAL: 14", "FINAL: 14", "FINAL: 14"]}
+{"id": "validation_0221", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0222", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0223", "shape": "sub", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47"]}
+{"id": "validation_0224", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0225", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 3", "FINAL: 3", "FINAL: 3", "FINAL: 3", "FINAL: 3", "FINAL: 3", "FINAL: 3", "FINAL: 3", "FINAL: 3"]}
+{"id": "validation_0226", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0227", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0228", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0625, "correct": ["FINAL: 360"]}
+{"id": "validation_0229", "shape": "sub", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5"]}
+{"id": "validation_0230", "shape": "add", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 70", "FINAL: 70", "FINAL: 70", "FINAL: 70", "FIRST:\nFINAL: 70", "FINAL: 70", "FINAL: 70", "FINAL: 70", "FINAL: 70", "FINAL: 70"]}
+{"id": "validation_0231", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0625, "correct": ["FINAL: 136"]}
+{"id": "validation_0232", "shape": "add", "difficulty": "easy", "pass_rate": 0.6875, "correct": ["FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47", "FINAL: 47"]}
+{"id": "validation_0233", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0234", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0235", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0236", "shape": "sub", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5", "FINAL: 5"]}
+{"id": "validation_0237", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 83", "FINAL: 83", "FINAL: 83", "FINAL: 83", "FINAL: 83", "FINAL: 83", "FINAL: 83", "FINAL: 83", "FINAL: 83"]}
+{"id": "validation_0238", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0239", "shape": "mul", "difficulty": "medium", "pass_rate": 0.125, "correct": ["FINAL: 104", "FINAL: 104"]}
+{"id": "validation_0240", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 92", "FINAL: 92", "FINAL: 92", "FINAL: 92", "FINAL: 92", "FINAL: 92", "FINAL: 92", "FINAL: 92", "FINAL: 92"]}
+{"id": "validation_0241", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0242", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5, "correct": ["FINAL: 141", "FINAL: 141", "FINAL: 141", "FINAL: 141", "FINAL: 141", "FINAL: 141", "FINAL: 141", "Final: 141"]}
+{"id": "validation_0243", "shape": "add", "difficulty": "easy", "pass_rate": 0.3125, "correct": ["FINAL: 111", "FINAL: 111", "FINAL: 111", "FINAL: 111", "FINAL: 111"]}
+{"id": "validation_0244", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0245", "shape": "add", "difficulty": "easy", "pass_rate": 0.8125, "correct": ["FINAL: 107", "FINAL: 107", "FINAL: 107", "FINAL: 107", "FINAL: 107", "FINAL: 107", "FINAL: 107", "FINAL: 107", "FINAL: 107", "FINAL: 107", "FINAL: 107", "FINAL: 107", "FINAL: 107"]}
+{"id": "validation_0246", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 16", "INITIAL: 65 - 49\nFINAL: 16", "FINAL: 16", "FINAL: 16", "FINAL: 16", "FINAL: 16", "FINAL: 16", "FINAL: 16"]}
+{"id": "validation_0247", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0248", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0249", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0625, "correct": ["FIRST STEP:\n(72 - 41) = 31\n\nSECOND STEP:\n31 * 5 = 155\n\nFINAL: 155"]}
+{"id": "validation_0250", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 12", "Final result:\n\nFINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12"]}
+{"id": "validation_0251", "shape": "sub", "difficulty": "easy", "pass_rate": 0.375, "correct": ["FINAL: 20", "FINAL: 20", "FINAL: 20", "FINAL: 20", "FINAL: 20", "FINAL: 20"]}
+{"id": "validation_0252", "shape": "sub", "difficulty": "easy", "pass_rate": 0.6875, "correct": ["FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10", "FINAL: 10"]}
+{"id": "validation_0253", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0625, "correct": ["FINAL: 60"]}
+{"id": "validation_0254", "shape": "sub", "difficulty": "easy", "pass_rate": 0.8125, "correct": ["FINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7"]}
+{"id": "validation_0255", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5, "correct": ["FINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7", "The calculation is 17 - 10 = 7\n\nFINAL: 7", "FINAL: 7", "FINAL: 7", "FINAL: 7"]}
+{"id": "validation_0256", "shape": "mul", "difficulty": "medium", "pass_rate": 0.1875, "correct": ["FINAL: 288", "FINAL: 288", "36 * 8 = 288  \nFINAL: 288"]}
+{"id": "validation_0257", "shape": "add", "difficulty": "easy", "pass_rate": 0.75, "correct": ["FINAL: 78", "FINAL: 78", "FORWARD:\nFINAL: 78", "FINAL: 78", "FINAL: 78", "FINAL: 78", "FINAL: 78", "FINAL: 78", "FINAL: 78", "Final: 78", "FINAL: 78", "FINAL: 78"]}
+{"id": "validation_0258", "shape": "add", "difficulty": "easy", "pass_rate": 0.8125, "correct": ["FINAL: 145", "FINAL: 145", "FINAL: 145", "FINAL: 145", "FINAL: 145", "FINAL: 145", "FINAL: 145", "FINAL: 145", "FINAL: 145", "FINAL: 145", "FINAL: 145", "FINAL: 145", "FINAL: 145"]}
+{"id": "validation_0259", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0260", "shape": "mul", "difficulty": "medium", "pass_rate": 0.4375, "correct": ["FINAL: 336", "FINAL: 336", "FINAL: 336", "FINAL: 336", "FINAL: 336", "FINAL: 336", "FINAL: 336"]}
+{"id": "validation_0261", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.1875, "correct": ["FINAL: 71", "FINAL: 71", "FINAL: 71"]}
+{"id": "validation_0262", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8", "FINAL: 8"]}
+{"id": "validation_0263", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0264", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0265", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0266", "shape": "mul", "difficulty": "medium", "pass_rate": 0.375, "correct": ["FINAL: 189", "FINAL: 189", "FINAL: 189", "FINAL: 189", "FINAL: 189", "FINAL: 189"]}
+{"id": "validation_0267", "shape": "sub", "difficulty": "easy", "pass_rate": 0.375, "correct": ["FINAL: 23", "FINAL: 23", "FINAL: 23", "FINAL: 23", "FINAL: 23", "FINAL: 23"]}
+{"id": "validation_0268", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0269", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0270", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85", "FINAL: 85", "Final: 85", "FINAL: 85", "FINAL: 85"]}
+{"id": "validation_0271", "shape": "add", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 117", "FINAL: 117", "FINAL: 117", "FINAL: 117", "FINAL: 117", "FINAL: 117", "FINAL: 117", "FINAL: 117", "FINAL: 117"]}
+{"id": "validation_0272", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0273", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0274", "shape": "add", "difficulty": "easy", "pass_rate": 0.4375, "correct": ["FINAL: 99", "FINAL: 99", "FINAL: 99", "FINAL: 99", "FINAL: 99", "FINAL: 99", "FINAL: 99"]}
+{"id": "validation_0275", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0276", "shape": "mul", "difficulty": "medium", "pass_rate": 0.0625, "correct": ["10 * 4 = 40\nFINAL: 40"]}
+{"id": "validation_0277", "shape": "paren_mul", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0278", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0279", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0280", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0281", "shape": "sub", "difficulty": "easy", "pass_rate": 0.5625, "correct": ["FINAL: 13", "FINAL: 13", "FINAL: 13", "FINAL: 13", "FINAL: 13", "FINAL: 13", "FINAL: 13", "FINAL: 13", "FINAL: 13"]}
+{"id": "validation_0282", "shape": "sub", "difficulty": "easy", "pass_rate": 0.25, "correct": ["FINAL: 71", "FINAL: 71", "FINAL: 71", "FINAL: 71"]}
+{"id": "validation_0283", "shape": "add", "difficulty": "easy", "pass_rate": 0.6875, "correct": ["FINAL: 138", "FINAL: 138", "FINAL: 138", "FINAL: 138", "FINAL: 138", "FINAL: 138", "FINAL: 138", "FINAL: 138", "FINAL: 138", "FINAL: 138", "FINAL: 138"]}
+{"id": "validation_0284", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0285", "shape": "add", "difficulty": "easy", "pass_rate": 0.375, "correct": ["FINAL: 114", "FINAL: 114", "FINAL: 114", "FINAL: 114", "FINAL: 114", "FINAL: 114"]}
+{"id": "validation_0286", "shape": "mul_sub", "difficulty": "hard", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0287", "shape": "mul", "difficulty": "medium", "pass_rate": 0.1875, "correct": ["FINAL: 168", "FINAL: 168", "FINAL: 168"]}
+{"id": "validation_0288", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5625, "correct": ["FINAL: 166", "FINAL: 166", "FINAL: 166", "BEGIN:_integer_RESULT\n\n83 * 2 = 166\n\nFINAL: 166", "FINAL: 166", "FINAL: 166", "FINAL: 166", "FINAL: 166", "FINAL: 166"]}
+{"id": "validation_0289", "shape": "mul", "difficulty": "medium", "pass_rate": 0.4375, "correct": ["FINAL: 96", "FINAL: 96", "FINAL: 96", "FINAL: 96", "FINAL: 96", "FINAL: 96", "FINAL: 96"]}
+{"id": "validation_0290", "shape": "add_mul", "difficulty": "medium", "pass_rate": 0.0, "correct": []}
+{"id": "validation_0291", "shape": "mul", "difficulty": "medium", "pass_rate": 0.4375, "correct": ["The calculation \\(36 \\times 4\\) using standard order of operations (PEMDAS/BODMAS) is as follows:\n\n1. Multiply: \\(36 \\times 4 = 144\\)\n\nSo, the final answer is 144.\n\nFINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144"]}
+{"id": "validation_0292", "shape": "sub", "difficulty": "easy", "pass_rate": 0.3125, "correct": ["FINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12", "FINAL: 12"]}
+{"id": "validation_0293", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5625, "correct": ["FINAL: 106", "FINAL: 106", "FINAL: 106", "FINAL: 106", "FINAL: 106", "FINAL: 106", "FINAL: 106", "FINAL: 106", "FINAL: 106"]}
+{"id": "validation_0294", "shape": "add", "difficulty": "easy", "pass_rate": 0.4375, "correct": ["FINAL: 46", "Final calculation result:\nFINAL: 46", "FINAL: 46", "FINAL: 46", "FINAL: 46", "FINAL: 46", "FINAL: 46"]}
+{"id": "validation_0295", "shape": "mul", "difficulty": "medium", "pass_rate": 0.4375, "correct": ["Final: 188", "FINAL: 188", "FINAL: 188", "FINAL: 188", "FINAL: 188", "FINAL: 188", "FINAL: 188"]}
+{"id": "validation_0296", "shape": "sub", "difficulty": "easy", "pass_rate": 0.625, "correct": ["FINAL: 45", "FINAL: 45", "FINAL: 45", "FINAL: 45", "Final: 45", "Final result:\nFINAL: 45", "FINAL: 45", "FINAL: 45", "FINAL: 45", "FINAL: 45"]}
+{"id": "validation_0297", "shape": "sub", "difficulty": "easy", "pass_rate": 0.75, "correct": ["FINAL: 18", "FINAL: 18", "FINAL: 18", "FINAL: 18", "FINAL: 18", "FINAL: 18", "FINAL: 18", "FINAL: 18", "FINAL: 18", "The final step is:\nFINAL: 18", "FINAL: 18", "FINAL: 18"]}
+{"id": "validation_0298", "shape": "mul", "difficulty": "medium", "pass_rate": 0.5625, "correct": ["FINAL: 432", "FINAL: 432", "FINAL: 432", "FINAL: 432", "FINAL: 432", "FINAL: 432", "FINAL: 432", "FINAL: 432", "FINAL: 432"]}
+{"id": "validation_0299", "shape": "add", "difficulty": "easy", "pass_rate": 0.6875, "correct": ["FINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144", "Final Answer for 69 + 75:\nFINAL: 144", "FINAL: 144", "FINAL: 144", "FINAL: 144"]}

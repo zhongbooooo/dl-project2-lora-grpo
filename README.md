@@ -10,15 +10,20 @@ provided training questions, and **GRPO** with verifiable rewards.
 
 | Model | Greedy acc. | Easy | Medium | Hard | Sampled pass rate (T=1, k=16) | `a*b-c` sampled |
 |---|---|---|---|---|---|---|
-| Frozen base, starter prompt, 64 tok | 46.7% | 95% | 42% | 3% | – | – |
-| Supplied GRPO baseline (starter) | 46.7% | 96% | 42% | 2% | – | – |
+| Frozen base, starter prompt, 64 tok | 46.7% | 95% | 42% | 3% | 0.261 | 0.000 |
+| Supplied GRPO baseline (starter) | 46.7% | 96% | 42% | 2% | 0.381 | 0.001 |
 | Frozen base, `steps` prompt, 128 tok | 36.3% | 0% | 43% | 66% | 0.089 | 0.043 |
 | GRPO only (no SFT) | 94.7% | 100% | 99% | 85% | 0.928 | 0.624 |
 | SFT only | 99.3% | 100% | 100% | 98% | 0.979 | 0.909 |
 | **SFT + GRPO (final, `adapters/main`)** | **99.0%** | 100% | 100% | 97% | **0.985** | **0.936** |
+| SFT + GRPO, seed 2 (`adapters/main_s2`) | 99.0% | – | – | – | 0.985 | 0.950 |
+| SFT + GRPO + hard-set refresh (`adapters/main3`) | 99.3% | – | – | – | 0.986 | 0.941 |
 | SFT + GRPO, lr 5e-5, 8 epochs (`adapters/main2`) | 99.0% | 100% | 100% | 97% | 0.982 | 0.936 |
 
-Kaggle public leaderboard: 0.98333 (both `main` and `main2`).
+Sampled pass rates are stochastic estimates (no fixed sampling seed); differences below ~0.01 are within noise.
+
+**Kaggle public leaderboard** (180 questions; one question = 0.56%): main 0.98333, main2 0.98333,
+main3 0.97778, main_s2 0.97778. **Final selected submissions: `main` and `main3`.**
 Full per-difficulty / per-shape tables: `results/summary.json`; figures: `results/figs/`.
 
 ## Method summary
@@ -35,6 +40,9 @@ Full per-difficulty / per-shape tables: `results/summary.json`; figures: `result
    beta=0, lr 2e-5, 4 epochs over the kept questions, starter reward (1 / 0.1 / 0).
 5. **Inference** (`predict.py`): one greedy completion, ≤128 new tokens, starter parser
    `reward.parse_answer`. No tools, sampling, reranking, or ensembling.
+6. **Hard-set refresh (`main3`, second selected submission)**: probe the training set again
+   with the `main` adapter, then continue GRPO from `main` for 2 epochs (lr 2e-5) on the
+   questions it still misses at least once in 8 samples.
 
 ## Reproduce
 
@@ -42,9 +50,9 @@ Full per-difficulty / per-shape tables: `results/summary.json`; figures: `result
 pip install -r requirements.txt
 # put train.csv, validation.csv, test.csv, sample_submission.csv from the course in data/
 
-# exact submission from the released adapter
-python predict.py --adapter adapters/main --prompt steps --max-new 128 \
-    --data data/test.csv --output submission.csv
+# exact submissions from the released adapters (selected: main and main3)
+python predict.py --adapter adapters/main  --prompt steps --max-new 128 --data data/test.csv --output submission_main.csv
+python predict.py --adapter adapters/main3 --prompt steps --max-new 128 --data data/test.csv --output submission_main3.csv
 
 # full training pipeline
 bash scripts/reproduce_final.sh
@@ -63,6 +71,6 @@ bash scripts/reproduce_final.sh
 | `train.py` | Configurable LoRA + GRPO with checkpoint/resume |
 | `predict.py` | **Exact inference script** used for the submission |
 | `analyze.py`, `count_params.py` | Error analysis, reward curves, parameter counts |
-| `adapters/` | Final LoRA adapters (`main` = submitted, `main2`, `sft`) |
+| `adapters/` | LoRA adapters: `main` and `main3` (selected submissions), `main2`, `main_s2`, `sft` |
 | `submissions/` | Submitted CSV files |
 | `results/` | Run statistics (time, peak memory, GPU), training logs, predictions, figures |
