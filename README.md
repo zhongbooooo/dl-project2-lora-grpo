@@ -13,7 +13,7 @@ provided training questions, and **GRPO** with verifiable rewards.
 | Frozen base, starter prompt, 64 tok | 46.7% | 95% | 42% | 3% | – | – |
 | Supplied GRPO baseline (starter) | 46.7% | 96% | 42% | 2% | – | – |
 | Frozen base, `steps` prompt, 128 tok | 36.3% | 0% | 43% | 66% | 0.089 | 0.043 |
-| GRPO only (no SFT) | 94.7% | – | – | – | 0.928 | 0.624 |
+| GRPO only (no SFT) | 94.7% | 100% | 99% | 85% | 0.928 | 0.624 |
 | SFT only | 99.3% | 100% | 100% | 98% | 0.979 | 0.909 |
 | **SFT + GRPO (final, `adapters/main`)** | **99.0%** | 100% | 100% | 97% | **0.985** | **0.936** |
 | SFT + GRPO, lr 5e-5, 8 epochs (`adapters/main2`) | 99.0% | 100% | 100% | 97% | 0.982 | 0.936 |
