@@ -19,6 +19,8 @@ provided training questions, and **GRPO** with verifiable rewards.
 | SFT + GRPO, seed 2 (`adapters/main_s2`) | 99.0% | – | – | – | 0.985 | 0.950 |
 | SFT + GRPO + hard-set refresh (`adapters/main3`) | 99.3% | – | – | – | 0.986 | 0.941 |
 | SFT + GRPO, lr 5e-5, 8 epochs (`adapters/main2`) | 99.0% | 100% | 100% | 97% | 0.982 | 0.936 |
+| SFT only, `steps_detail` prompt | 97.7% | 98% | 100% | 95% | 0.943 | 0.752 |
+| SFT + GRPO, `steps_detail` prompt | 98.3% | 98% | 100% | 97% | 0.977 | 0.924 |
 
 Sampled pass rates are stochastic estimates (no fixed sampling seed); differences below ~0.01 are within noise.
 
