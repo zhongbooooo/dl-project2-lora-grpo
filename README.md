@@ -22,6 +22,8 @@ provided training questions, and **GRPO** with verifiable rewards.
 | SFT only, `steps_detail` prompt | AdamW | 97.7% | 98% | 100% | 95% | 0.943 | 0.752 | |
 | SFT + GRPO, `steps_detail` prompt | AdamW | 98.3% | 98% | 100% | 97% | 0.977 | 0.924 | 97.7% |
 | SFT + GRPO, groups of 16 (16 answers x 4 questions per step, 4 epochs) | AdamW | 99.0% | 100% | 100% | 97% | 0.985 | 0.935 | 97.7% |
+| SFT only, SGD (lr 0.03) | SGD (momentum 0.9) | 98.7% | 100% | 99% | 97% | 0.975 | 0.906 | |
+| SFT + GRPO, SGD (SFT lr 0.03, GRPO lr 0.003) | SGD (momentum 0.9) | 99.0% | 100% | 99% | 98% | 0.980 | 0.922 | 98.3% |
 
 Sampled pass rates are stochastic estimates (no fixed sampling seed); differences below ~0.01 are within noise.
 
