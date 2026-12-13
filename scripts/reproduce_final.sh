@@ -13,9 +13,8 @@ python train.py --init-adapter runs/sft/adapter --prompt steps --max-new 128 \
 # 4. Validation and test predictions
 python predict.py --adapter runs/main/adapter --prompt steps --data data/validation.csv --output preds/main.csv
 python predict.py --adapter runs/main/adapter --prompt steps --data data/test.csv --output submission.csv
-# 5. Second selected submission (main3): refresh the hard set with main, continue GRPO
-python probe.py --adapter runs/main/adapter --prompt steps --k 8 --output runs/probe_main_train.jsonl
-python train.py --init-adapter runs/main/adapter --prompt steps --max-new 128 \
-    --probe runs/probe_main_train.jsonl --max-pass 0.875 --gens 8 --prompts-per-step 4 \
-    --epochs 2 --lr 2e-5 --beta 0 --reward starter --save-every 25 --output runs/main3
-python predict.py --adapter runs/main3/adapter --prompt steps --data data/test.csv --output submission_main3.csv
+# 5. Second selected submission (main2): same as main but lr 5e-5 and 8 epochs
+python train.py --init-adapter runs/sft/adapter --prompt steps --max-new 128 \
+    --probe runs/probe_sft.jsonl --max-pass 0.875 --gens 8 --prompts-per-step 4 \
+    --epochs 8 --lr 5e-5 --beta 0 --reward starter --save-every 50 --output runs/main2
+python predict.py --adapter runs/main2/adapter --prompt steps --data data/test.csv --output submission_main2.csv
