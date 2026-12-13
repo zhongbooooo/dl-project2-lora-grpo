@@ -8,20 +8,20 @@ provided training questions, and **GRPO** with verifiable rewards.
 
 ## Results (validation, 300 questions)
 
-| Model | Optimizer | Greedy acc. | Easy | Medium | Hard | Sampled pass rate (T=1, k=16) | `a*b-c` sampled |
-|---|---|---|---|---|---|---|---|
-| Frozen base, starter prompt, 64 tok | – (no training) | 46.7% | 95% | 42% | 3% | 0.261 | 0.000 |
-| Supplied GRPO baseline (starter) | AdamW | 46.7% | 96% | 42% | 2% | 0.381 | 0.001 |
-| Frozen base, `steps` prompt, 128 tok | – (no training) | 36.3% | 0% | 43% | 66% | 0.089 | 0.043 |
-| GRPO only (no SFT) | AdamW | 94.7% | 100% | 99% | 85% | 0.928 | 0.624 |
-| SFT only | AdamW | 99.3% | 100% | 100% | 98% | 0.979 | 0.909 |
-| **SFT + GRPO (final, `adapters/main`)** | AdamW | **99.0%** | 100% | 100% | 97% | **0.985** | **0.936** |
-| SFT + GRPO, seed 2 (`adapters/main_s2`) | AdamW | 99.0% | – | – | – | 0.985 | 0.950 |
-| SFT + GRPO + hard-set refresh (`adapters/main3`) | AdamW | 99.3% | – | – | – | 0.986 | 0.941 |
-| SFT + GRPO, lr 5e-5, 8 epochs (`adapters/main2`) | AdamW | 99.0% | 100% | 100% | 97% | 0.982 | 0.936 |
-| SFT only, `steps_detail` prompt | AdamW | 97.7% | 98% | 100% | 95% | 0.943 | 0.752 |
-| SFT + GRPO, `steps_detail` prompt | AdamW | 98.3% | 98% | 100% | 97% | 0.977 | 0.924 |
-| SFT + GRPO, groups of 16 (16 answers x 4 questions per step, 4 epochs) | AdamW | 99.0% | 100% | 100% | 97% | 0.985 | 0.935 |
+| Model | Optimizer | Greedy acc. | Easy | Medium | Hard | Sampled pass rate (T=1, k=16) | `a*b-c` sampled | Kaggle public |
+|---|---|---|---|---|---|---|---|---|
+| Frozen base, starter prompt, 64 tok | – (no training) | 46.7% | 95% | 42% | 3% | 0.261 | 0.000 | |
+| Supplied GRPO baseline (starter) | AdamW | 46.7% | 96% | 42% | 2% | 0.381 | 0.001 | |
+| Frozen base, `steps` prompt, 128 tok | – (no training) | 36.3% | 0% | 43% | 66% | 0.089 | 0.043 | |
+| GRPO only (no SFT) | AdamW | 94.7% | 100% | 99% | 85% | 0.928 | 0.624 | |
+| SFT only | AdamW | 99.3% | 100% | 100% | 98% | 0.979 | 0.909 | |
+| **SFT + GRPO (final, `adapters/main`)** | AdamW | **99.0%** | 100% | 100% | 97% | **0.985** | **0.936** | 98.3% |
+| SFT + GRPO, seed 2 (`adapters/main_s2`) | AdamW | 99.0% | – | – | – | 0.985 | 0.950 | |
+| SFT + GRPO + hard-set refresh (`adapters/main3`) | AdamW | 99.3% | – | – | – | 0.986 | 0.941 | |
+| SFT + GRPO, lr 5e-5, 8 epochs (`adapters/main2`) | AdamW | 99.0% | 100% | 100% | 97% | 0.982 | 0.936 | |
+| SFT only, `steps_detail` prompt | AdamW | 97.7% | 98% | 100% | 95% | 0.943 | 0.752 | |
+| SFT + GRPO, `steps_detail` prompt | AdamW | 98.3% | 98% | 100% | 97% | 0.977 | 0.924 | 97.7% |
+| SFT + GRPO, groups of 16 (16 answers x 4 questions per step, 4 epochs) | AdamW | 99.0% | 100% | 100% | 97% | 0.985 | 0.935 | 97.7% |
 
 Sampled pass rates are stochastic estimates (no fixed sampling seed); differences below ~0.01 are within noise.
 
