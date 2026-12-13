@@ -14,11 +14,11 @@ provided training questions, and **GRPO** with verifiable rewards.
 | Supplied GRPO baseline (starter) | AdamW | 46.7% | 96% | 42% | 2% | 0.381 | 0.001 | |
 | Frozen base, `steps` prompt, 128 tok | – (no training) | 36.3% | 0% | 43% | 66% | 0.089 | 0.043 | |
 | GRPO only (no SFT) | AdamW | 94.7% | 100% | 99% | 85% | 0.928 | 0.624 | |
-| SFT only | AdamW | 99.3% | 100% | 100% | 98% | 0.979 | 0.909 | |
+| SFT only | AdamW | 99.3% | 100% | 100% | 98% | 0.979 | 0.909 | 97.8% |
 | **SFT + GRPO (final, `adapters/main`)** | AdamW | **99.0%** | 100% | 100% | 97% | **0.985** | **0.936** | 98.3% |
-| SFT + GRPO, seed 2 (`adapters/main_s2`) | AdamW | 99.0% | – | – | – | 0.985 | 0.950 | |
-| SFT + GRPO + hard-set refresh (`adapters/main3`) | AdamW | 99.3% | – | – | – | 0.986 | 0.941 | |
-| SFT + GRPO, lr 5e-5, 8 epochs (`adapters/main2`) | AdamW | 99.0% | 100% | 100% | 97% | 0.982 | 0.936 | |
+| SFT + GRPO, seed 2 (`adapters/main_s2`) | AdamW | 99.0% | 100% | 99% | 99% | 0.985 | 0.950 | 97.8% |
+| SFT + GRPO + hard-set refresh (`adapters/main3`) | AdamW | 99.3% | 100% | 100% | 98% | 0.986 | 0.941 | 97.8% |
+| SFT + GRPO, lr 5e-5, 8 epochs (`adapters/main2`) | AdamW | 99.0% | 100% | 100% | 97% | 0.982 | 0.936 | 98.3% |
 | SFT only, `steps_detail` prompt | AdamW | 97.7% | 98% | 100% | 95% | 0.943 | 0.752 | |
 | SFT + GRPO, `steps_detail` prompt | AdamW | 98.3% | 98% | 100% | 97% | 0.977 | 0.924 | 97.7% |
 | SFT + GRPO, groups of 16 (16 answers x 4 questions per step, 4 epochs) | AdamW | 99.0% | 100% | 100% | 97% | 0.985 | 0.935 | 97.7% |
@@ -28,7 +28,25 @@ provided training questions, and **GRPO** with verifiable rewards.
 Sampled pass rates are stochastic estimates (no fixed sampling seed); differences below ~0.01 are within noise.
 
 **Kaggle public leaderboard** (180 questions; one question = 0.56%): main 0.98333, main2 0.98333,
-main3 0.97778, main_s2 0.97778. **Final selected submissions: `main` and `main3`.**
+main3 0.97778, main_s2 0.97778, SFT only (reference, not selected) 0.97778.
+**Final selected submissions: `main` and `main2`** (both SFT + GRPO; GRPO is required).
+
+## Compute (single GPU)
+
+| Run | Stage | GPU | Time | Peak allocated memory |
+|---|---|---|---|---|
+| Supplied GRPO baseline (starter) | GRPO, 150 steps | NVIDIA L4 | 4.5 min | 1.2 GiB |
+| SFT warm start (`sft`) | SFT, 2 epochs | NVIDIA L4 | 2.1 min | 13.0 GiB |
+| SFT, finer traces (`sft_v2`, ablation) | SFT, 2 epochs | NVIDIA L4 | 2.4 min | 14.3 GiB |
+| **SFT + GRPO (`main`)** | GRPO, 150 steps | NVIDIA L4 | **15.6 min** | **1.9 GiB** |
+| SFT + GRPO, lr 5e-5, 8 epochs (`main2`) | GRPO, 300 steps | NVIDIA L4 | 30.7 min | 2.0 GiB |
+| GRPO only (`grpo_only`) | GRPO, 450 steps | NVIDIA L4 | 34.2 min | 2.8 GiB |
+| SFT + GRPO, seed 2 (`main_s2`) | GRPO, 150 steps | NVIDIA L4 | ≈16 min (same config as `main`)* | 2.0 GiB |
+| Hard-set refresh (`main3`) | GRPO from `main` | NVIDIA L4 | not recorded* | 1.9 GiB |
+
+\*The `stats.json` of these two runs was overwritten when the notebook cell was re-run later with
+`--resume` on a T4 after training had already finished; the original L4 timing was not kept.
+Times exclude the probe passes (≈2 min per 300 questions with k=8 on an L4).
 Full per-difficulty / per-shape tables: `results/summary.json`; figures: `results/figs/`.
 
 ## Method summary
@@ -45,7 +63,7 @@ Full per-difficulty / per-shape tables: `results/summary.json`; figures: `result
    beta=0, lr 2e-5, 4 epochs over the kept questions, starter reward (1 / 0.1 / 0).
 5. **Inference** (`predict.py`): one greedy completion, ≤128 new tokens, starter parser
    `reward.parse_answer`. No tools, sampling, reranking, or ensembling.
-6. **Hard-set refresh (`main3`, second selected submission)**: probe the training set again
+6. **Hard-set refresh (`main3`, extension)**: probe the training set again
    with the `main` adapter, then continue GRPO from `main` for 2 epochs (lr 2e-5) on the
    questions it still misses at least once in 8 samples.
 
@@ -55,9 +73,9 @@ Full per-difficulty / per-shape tables: `results/summary.json`; figures: `result
 pip install -r requirements.txt
 # put train.csv, validation.csv, test.csv, sample_submission.csv from the course in data/
 
-# exact submissions from the released adapters (selected: main and main3)
+# exact submissions from the released adapters (selected: main and main2)
 python predict.py --adapter adapters/main  --prompt steps --max-new 128 --data data/test.csv --output submission_main.csv
-python predict.py --adapter adapters/main3 --prompt steps --max-new 128 --data data/test.csv --output submission_main3.csv
+python predict.py --adapter adapters/main2 --prompt steps --max-new 128 --data data/test.csv --output submission_main2.csv
 
 # full training pipeline
 bash scripts/reproduce_final.sh
@@ -76,6 +94,6 @@ bash scripts/reproduce_final.sh
 | `train.py` | Configurable LoRA + GRPO with checkpoint/resume |
 | `predict.py` | **Exact inference script** used for the submission |
 | `analyze.py`, `count_params.py` | Error analysis, reward curves, parameter counts |
-| `adapters/` | LoRA adapters: `main` and `main3` (selected submissions), `main2`, `main_s2`, `sft` |
+| `adapters/` | LoRA adapters: `main` and `main2` (selected submissions), `main3`, `main_s2`, `sft` |
 | `submissions/` | Submitted CSV files |
 | `results/` | Run statistics (time, peak memory, GPU), training logs, predictions, figures |
