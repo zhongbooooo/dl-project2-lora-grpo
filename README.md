@@ -16,9 +16,9 @@ provided training questions, and **GRPO** with verifiable rewards.
 | GRPO only (no SFT) | AdamW | 94.7% | 100% | 99% | 85% | 0.928 | 0.624 | |
 | SFT only | AdamW | 99.3% | 100% | 100% | 98% | 0.979 | 0.909 | 97.8% |
 | **SFT + GRPO (final, `adapters/main`)** | AdamW | **99.0%** | 100% | 100% | 97% | **0.985** | **0.936** | 98.3% |
-| SFT + GRPO, seed 2 (`adapters/main_s2`) | AdamW | 99.0% | 100% | 99% | 99% | 0.985 | 0.950 | 97.8% |
+| SFT + GRPO, seed 2 (`adapters/main_s2`) | AdamW | 99.3% | 100% | 99% | 99% | 0.985 | 0.950 | 97.8% |
 | SFT + GRPO + hard-set refresh (`adapters/main3`) | AdamW | 99.3% | 100% | 100% | 98% | 0.986 | 0.941 | 97.8% |
-| SFT + GRPO, lr 5e-5, 8 epochs (`adapters/main2`) | AdamW | 99.0% | 100% | 100% | 97% | 0.982 | 0.936 | 98.3% |
+| SFT + GRPO, lr 5e-5, 8 epochs (`adapters/main2`) | AdamW | 99.0% | 100% | 99% | 98% | 0.982 | 0.936 | 98.3% |
 | SFT only, `steps_detail` prompt | AdamW | 97.7% | 98% | 100% | 95% | 0.943 | 0.752 | |
 | SFT + GRPO, `steps_detail` prompt | AdamW | 98.3% | 98% | 100% | 97% | 0.977 | 0.924 | 97.7% |
 | SFT + GRPO, groups of 16 (16 answers x 4 questions per step, 4 epochs) | AdamW | 99.0% | 100% | 100% | 97% | 0.985 | 0.935 | 97.7% |
@@ -26,6 +26,7 @@ provided training questions, and **GRPO** with verifiable rewards.
 | SFT + GRPO, SGD (SFT lr 0.03, GRPO lr 0.003) | SGD (momentum 0.9) | 99.0% | 100% | 99% | 98% | 0.980 | 0.922 | 98.3% |
 
 Sampled pass rates are stochastic estimates (no fixed sampling seed); differences below ~0.01 are within noise.
+Greedy outputs can differ by about one question between an L4 (BF16) and a T4 (FP16). The `main_s2` validation predictions were regenerated on a T4 (99.3%; the original L4 run gave 99.0%).
 
 **Kaggle public leaderboard** (180 questions; one question = 0.56%): main 0.98333, main2 0.98333,
 main3 0.97778, main_s2 0.97778, SFT only (reference, not selected) 0.97778.
